@@ -1,0 +1,1021 @@
+internship_id,organization_name,sector,required_skills,location,duration_months,stipend,capacity,affirmative_action_priority
+1,More LLC,Logistics,"Marketing, Machine Learning, Design, Kubernetes, Cloud, Docker, Time Management, Public Speaking",Noida,11,10000,0,Women
+2,"Ahuja, Dara and Nayak",Child Development,"Deep Learning, Communication, Java, Cloud, Finance, Machine Learning, Marketing, Kubernetes, Python, Docker",Bhilai,12,5000,5000,Women
+3,Muni-Ghose,Tourism,"Machine Learning, Communication, Public Speaking, Statistics, Leadership, CAD, Time Management",Singrauli,8,20000,5000,
+4,Borra-Garg,E-commerce,"Cloud, CAD, Marketing, SQL, Leadership, Java, Statistics",Delhi,6,50000,0,SC/ST
+5,Bhavsar LLC,TravelTech,"Docker, Problem Solving, Deep Learning, Marketing, Public Speaking, Design, Machine Learning, CAD, Finance",Vellore,8,0,5000,Women
+6,"Bhandari, Gade and Sathe",Child Development,"Python, Java, C++, SQL, Docker, Deep Learning, Kubernetes, Time Management, Communication",Durg,3,10000,5000,Disabled
+7,Suresh-Shroff,Dentistry,"SQL, Python, Design, C++, Java, Deep Learning",Ahmedabad,10,20000,76,Disabled
+8,Salvi Inc,Chemical Engineering,"Machine Learning, Design, Communication, Problem Solving, Java, Python, Time Management, SQL",Burhanpur,3,20000,0,
+9,Swamy-Kumar,Electronics,"Excel, C++, Public Speaking, Communication, Design, Machine Learning, Java, Python, Cloud, Finance",Aligarh,4,100000,86,Rural Students
+10,"Jha, Ben and Murty",Hospitality,"Docker, Leadership, Java, Cloud, Machine Learning, SQL, Time Management, Design, Finance, Excel",Rohtak,9,5000,1000,Rural Students
+11,"Kale, Bobal and Deol",Retail,"Deep Learning, Communication, Marketing, SQL, Time Management, Docker, Excel, Machine Learning",Karaikudi,6,50000,26,SC/ST
+12,"Chopra, D’Alia and Nazareth ",Design,"Cloud, Python, Marketing, Statistics, Kubernetes, Communication",Kanpur,5,10000,82,Disabled
+13,Koshy-Balasubramanian,FinTech,"Python, Java, Excel, Design, CAD",Bongaigaon,10,50000,5000,Disabled
+14,Ramakrishnan-Chada,Pharmaceuticals,"Deep Learning, Java, Excel, Time Management, Leadership, Marketing, Problem Solving, Cloud",Ahmednagar,9,20000,0,SC/ST
+15,"Srinivasan, Sha and Mody",E-commerce,"Communication, Docker, Design, Excel, Kubernetes, Finance, Public Speaking, Problem Solving",Pudukkottai,10,100000,28,Disabled
+16,"Mandal, Sharma and Lata",Marketing,"Docker, Finance, Java, Design, Communication, Statistics",Hazaribagh,10,10000,52,Rural Students
+17,"Radhakrishnan, Apte and Vasa",Environment,"Machine Learning, Finance, Leadership, Excel, Kubernetes, Docker, Time Management, Java",Madanapalle,12,20000,5000,Rural Students
+18,"Bhatti, Dyal and Prashad ",Food Tech,"CAD, Docker, Deep Learning, Kubernetes, Statistics",Jamshedpur,10,100000,1000,SC/ST
+19,Ahluwalia LLC,Meteorology,"Finance, Kubernetes, Time Management, Cloud, Marketing, CAD, Leadership, Excel, Design, Deep Learning",Mau,6,100000,3,Disabled
+20,"Saha, Thakur and Kala",Veterinary,"Java, Leadership, Kubernetes, Marketing, Finance, CAD, C++",Pune,9,10000,87,Disabled
+21,Hans Inc,Cloud Computing,"Time Management, Marketing, Design, Excel, Communication",Bulandshahr,11,0,0,Disabled
+22,Nadkarni-Date ,Legal,"Design, C++, Statistics, Problem Solving, Cloud, Deep Learning, Marketing, Finance",Bhind,4,50000,1000,Rural Students
+23,Arya-Zacharia,Fisheries,"Marketing, Statistics, Java, CAD, Python, Problem Solving, C++, Public Speaking, Leadership",Asansol,8,0,41,
+24,Manne-Ramachandran,Veterinary,"Python, Marketing, Leadership, Finance, Excel, Docker, SQL, Time Management, Design",Rajkot,6,50000,5000,Disabled
+25,,Software Engineering,"Finance, Excel, Marketing, Statistics, Problem Solving, Communication",Kumbakonam,7,50000,14,
+26,"thaman, devi and basak",Petroleum,"Excel, SQL, Kubernetes, Public Speaking, Statistics, Problem Solving, Docker, CAD, Marketing",Sambhal,12,50000,0,SC/ST
+27,"Saxena, Krishnamurthy and Upadhyay",Defense,"Public Speaking, C++, Communication, Design, Docker",Bally,8,50000,5000,
+28,Goel-Dutta,Climate Change,"Marketing, Deep Learning, Excel, Cloud, Python, Public Speaking, Communication, Leadership",Naihati,10,10000,9,Disabled
+29,"Zachariah, Bora and Gill",Chemical Engineering,"Docker, Leadership, C++, Public Speaking, Kubernetes, Statistics, Marketing",Arrah,3,0,1000,SC/ST
+30,"Dani, Parekh and Ramesh",Chemical Engineering,"CAD, Public Speaking, Deep Learning, Excel, Docker",Sambhal,6,5000,1000,SC/ST
+31,"Walla, Borde and Sarkar",Child Development,"Leadership, Java, Public Speaking, Machine Learning, Cloud, Design, Docker, Python",Gwalior,10,5000,5000,SC/ST
+32,Mangal-Mallick,Testing,"Problem Solving, Python, Java, Public Speaking, Deep Learning, Time Management, Design, SQL, Machine Learning",Motihari,8,20000,0,
+33,"Kalla, Sibal and Bhakta",Telecom,"Finance, Marketing, Java, Time Management, Machine Learning, Excel, Statistics, Design",Haridwar,11,10000,52,
+34,"Swamy, Verma and Menon",Data Science,"Java, Communication, Deep Learning, Cloud, Excel, Design",Sambhal,12,50000,12,
+35,Ahuja Inc,Deep Learning,"Public Speaking, CAD, Communication, Docker, Statistics, Design, C++",Ichalkaranji,8,10000,38,
+36,Saxena Inc,Legal,"Leadership, Java, SQL, Docker, Public Speaking, Time Management, Problem Solving, Deep Learning, Communication",Ghaziabad,4,10000,0,Women
+37,Sood Ltd,Fashion,"Docker, Statistics, Kubernetes, Java, Cloud, Public Speaking, Communication, Leadership, SQL, Design",Shimla,7,5000,60,
+38,Bedi-Om,Deep Learning,"Time Management, Problem Solving, Finance, Leadership, CAD",Ratlam,11,10000,17,
+39,"Parsa, Srinivasan and Ganesh",Civil Services,"Java, Design, Public Speaking, Problem Solving, Marketing, Statistics",Dibrugarh,10,20000,0,Women
+40,Padmanabhan-Seth,Advertising,"Design, Leadership, Excel, Time Management, Finance, Python, Java",Panihati,5,100000,5000,Women
+41,Memon-Balay,Public Health,"Machine Learning, Problem Solving, Cloud, Deep Learning, Public Speaking, Marketing, C++, Leadership, Time Management, Kubernetes",Sasaram,3,20000,0,Disabled
+42,,Fisheries,"Leadership, Problem Solving, Docker, C++, Finance, Time Management",Guwahati,10,100000,0,Disabled
+43,Soman-Basak,Psychology,"Marketing, Docker, SQL, Leadership, CAD, Excel, Cloud",Bangalore,9,100000,45,Disabled
+44,Bandi Group,LawTech,"Problem Solving, Finance, Docker, Statistics, Java, Public Speaking",Bhalswa Jahangir Pur,3,5000,44,Disabled
+45,Deep-Divan,Education Policy,"Design, C++, Time Management, Statistics, Finance, Cloud, Public Speaking, CAD, SQL",Bhubaneswar,5,20000,1000,
+46,Ravel-Munshi,Nursing,"Leadership, Deep Learning, Docker, Kubernetes, Python, SQL, Problem Solving, Finance, C++, Cloud",Thane,12,50000,1000,Women
+47,"Srinivasan, Gokhale and Rau",Dentistry,"Problem Solving, Public Speaking, Python, Communication, Finance, Deep Learning, Time Management, Design, Java, C++",Saharsa,4,0,5000,Disabled
+48,"Keer, Loke and Zachariah",Urban Planning,"Communication, Marketing, Design, Finance, Kubernetes, Statistics, Python, Time Management, Problem Solving, CAD",Yamunanagar,5,10000,51,Disabled
+49,,Manufacturing,"Machine Learning, Docker, SQL, Python, Design",Madhyamgram,7,0,23,
+50,"Kar, Narula and Kurian",Legal,"Java, Design, Excel, Time Management, Cloud, Finance, Machine Learning, Docker, Leadership",Thiruvananthapuram,5,5000,5000,Women
+51,,Public Policy,"Docker, Finance, Machine Learning, C++, Kubernetes, Statistics",Nagaon,6,10000,5000,Women
+52,lal ltd,Manufacturing,"Public Speaking, Cloud, Java, Marketing, Time Management, Python, Machine Learning, Docker, C++, Problem Solving",Kurnool,11,50000,77,
+53,Mandal LLC,AR/VR,"Cloud, Public Speaking, Machine Learning, C++, Deep Learning, Communication, CAD, Python, Statistics",Saharanpur,6,100000,0,Rural Students
+54,Sachdev and Sons,IoT,"Communication, Excel, Java, C++, Problem Solving, CAD",Serampore,10,100000,40,Disabled
+55,Lala-Ravel,Psychology,"C++, Excel, Cloud, Deep Learning, Java",Bijapur,4,100000,64,Women
+56,Mishra Group,Fisheries,"Kubernetes, Marketing, Communication, Finance, Java, Deep Learning, Statistics, C++, Leadership, Design",Ahmedabad,4,10000,34,Disabled
+57,Chaudhary and Sons,Climate Change,"Java, Deep Learning, C++, Docker, Public Speaking, Statistics, Python, CAD, Design",Tirunelveli,4,10000,0,SC/ST
+58,,Genomics,"Deep Learning, Machine Learning, Problem Solving, Public Speaking, Excel, Java, Statistics",Suryapet,10,100000,94,Women
+59,Halder PLC ,Journalism,"Time Management, Communication, Python, Excel, Deep Learning, Cloud, Leadership, Design, C++, Public Speaking",Jehanabad,8,50000,0,Rural Students
+60,Chatterjee-Brahmbhatt,Anthropology,"Excel, Java, Python, Time Management, Problem Solving, CAD, Design",Orai,8,50000,92,Rural Students
+61,Toor-Manda,Railways,"Java, Public Speaking, Kubernetes, Excel, Cloud, Docker, Design, Problem Solving, Statistics",Gudivada,9,5000,0,Disabled
+62,Kapoor-Patel,Food Tech,"Problem Solving, Machine Learning, Python, CAD, Docker, Leadership, Time Management",Latur,12,50000,1000,Rural Students
+63,Pandit PLC,Smart Cities,"Marketing, Kubernetes, Cloud, Public Speaking, Statistics, Excel",Barasat,3,0,5000,Disabled
+64,shah-lala,Journalism,"Deep Learning, Excel, Machine Learning, Design, Python, Java, Finance",Berhampore,7,0,44,
+65,Tara LLC,Bioinformatics,"CAD, Public Speaking, Cloud, Finance, C++, Problem Solving, Kubernetes, SQL",Buxar,8,100000,5000,SC/ST
+66,Shukla LLC,Public Health,"C++, Statistics, Machine Learning, Communication, Docker",Mira-Bhayandar,9,5000,0,Disabled
+67,Nath-Shanker ,Genomics,"SQL, Leadership, Problem Solving, Finance, Design",Bhusawal,11,0,32,Rural Students
+68,Anne-Maharaj,Dentistry,"Deep Learning, Kubernetes, C++, Public Speaking, Java, Communication, Problem Solving, Finance",Korba,3,5000,8,Women
+69,Handa-Jha,Astrophysics,"Marketing, Cloud, Public Speaking, Communication, Deep Learning, Excel, Java, Finance, Statistics",Anantapur,4,5000,74,
+70,"Kalla, Butala and Karpe",Telecom,"Marketing, SQL, Finance, C++, Time Management",Sri Ganganagar,9,50000,89,SC/ST
+71,"Cheema, Talwar and Sundaram",Neuroscience,"Finance, Leadership, SQL, Time Management, Communication, Excel",Shimla,6,50000,19,Women
+72,Walia-Dar,AR/VR,"Marketing, Machine Learning, Docker, Time Management, SQL",Mehsana,3,5000,0,Women
+73,borde group,Sports,"Marketing, Deep Learning, Leadership, SQL, Cloud, Public Speaking, CAD, Problem Solving",Kavali,3,50000,0,SC/ST
+74,"Raj, Kibe and Kumer",Media,"Deep Learning, Communication, Kubernetes, Cloud, Marketing, C++, Design, Python, Excel",Bhopal,6,5000,91,SC/ST
+75,Mammen-Khare,Agriculture,"Design, Docker, Excel, Public Speaking, Cloud, SQL, Kubernetes",Pimpri-Chinchwad,8,20000,0,SC/ST
+76,"Walia, Parekh and Subramaniam",Psychology,"Time Management, Docker, Cloud, Machine Learning, CAD, Marketing, Design, Java, Problem Solving, Statistics",Khandwa,4,20000,0,SC/ST
+77,Date PLC,Hospitality,"Public Speaking, Communication, Time Management, CAD, Design, Statistics, Excel, Problem Solving",Karnal,4,10000,5000,SC/ST
+78,Wadhwa and Sons,Blockchain,"Problem Solving, Kubernetes, Deep Learning, Python, C++, Docker, Communication, Java, Excel",Kanpur,12,20000,70,SC/ST
+79,"Pal, Dube and Barad",Fashion,"Finance, C++, Cloud, Kubernetes, Machine Learning, Excel, Time Management",Gwalior,6,100000,5000,SC/ST
+80,Pradhan Inc,Anthropology,"SQL, Python, Leadership, Cloud, Communication, Time Management, Public Speaking, Docker, Problem Solving, Machine Learning",Raebareli,12,20000,5000,SC/ST
+81,Chaudhuri Inc,Anthropology,"SQL, Kubernetes, Statistics, Communication, Cloud",Motihari,6,0,34,
+82,Narang Group,AR/VR,"Deep Learning, Python, Problem Solving, Docker, Cloud, CAD",Mumbai,7,0,59,
+83,Kalita-Sarin,Cloud Computing,"Finance, Problem Solving, Design, Marketing, Statistics, Java, Docker, SQL, Time Management",Kottayam,6,100000,45,
+84,"Chopra, Soman and Deshmukh",Consulting,"Kubernetes, CAD, Public Speaking, Marketing, Docker, Machine Learning",Proddatur,11,50000,1000,SC/ST
+85,"Banerjee, Baral and Ben",Advertising,"SQL, Deep Learning, Communication, Time Management, Problem Solving, Python, Design",Rajkot,12,20000,78,Women
+86,Dass LLC,Insurance,"Statistics, Excel, Java, Problem Solving, Finance, Cloud, Leadership, Docker",Farrukhabad,3,5000,97,
+87,Acharya-Tiwari,Veterinary,"Cloud, Kubernetes, Machine Learning, Deep Learning, Design, Docker, SQL, Java, Python",Moradabad,4,0,0,
+88,,IT,"Cloud, CAD, Public Speaking, Machine Learning, Docker, Python, Leadership, Java, C++, Excel",Bhatpara,8,10000,0,
+89,More LLC,Robotics,"Excel, Statistics, Kubernetes, CAD, Java, Time Management, Deep Learning, Python, Public Speaking, Machine Learning",Guna,3,100000,1000,Disabled
+90,Kaur-Nayak,Manufacturing,"CAD, Design, Docker, Deep Learning, Public Speaking, Java, Excel",Ahmednagar,6,10000,10,
+91,Sampath PLC,Pharmaceuticals,"Cloud, Communication, Docker, Time Management, Machine Learning, Statistics, Leadership",Nagaon,8,20000,5000,Disabled
+92,Vora-Baria,Quantum Computing,"Deep Learning, Machine Learning, Python, Excel, Design, Problem Solving, Time Management",Purnia,4,0,5000,Women
+93,"Rau, Shan and Gandhi",Energy,"Python, Marketing, Deep Learning, Java, Docker, Public Speaking",Avadi,6,10000,5000,SC/ST
+94,Kade LLC,Gaming,"C++, Machine Learning, Communication, Problem Solving, Time Management, CAD, Leadership",Bikaner,3,20000,61,Disabled
+95,"Dar, Kari and Rastogi",TravelTech,"Problem Solving, Marketing, Design, Deep Learning, Docker, Leadership",Kolkata,8,0,1000,SC/ST
+96,Sahni Inc,Consulting,"Machine Learning, Cloud, Statistics, Public Speaking, Excel",Kollam,6,20000,5000,Disabled
+97,"Amble, Karan and Dua",Marine,"Time Management, Java, CAD, C++, Public Speaking, Marketing, Kubernetes, Finance",Gaya,10,10000,62,Rural Students
+98,Chatterjee LLC,Renewable Energy,"Time Management, Communication, Python, Java, Excel",Sirsa,11,20000,0,
+99,Randhawa-Sha,AR/VR,"Excel, Kubernetes, Marketing, Problem Solving, Cloud, Docker, Statistics, Design",Dibrugarh,7,5000,77,SC/ST
+100,Anne-Raman,TravelTech,"Cloud, Excel, Statistics, Python, Public Speaking",Nanded,8,50000,66,SC/ST
+101,Madan-Parekh,AI Ethics,"C++, Excel, Time Management, Python, Leadership",Kakinada,9,0,26,Disabled
+102,Jaggi-Zacharia,GovTech,"Marketing, Cloud, Deep Learning, Public Speaking, Problem Solving, Kubernetes, Communication, Finance",Rourkela,5,50000,9,
+103,Keer-Oak,Architecture,"Marketing, Problem Solving, Communication, Machine Learning, C++, SQL",Mangalore,6,10000,5000,Rural Students
+104,pingle group,Dentistry,"Python, Deep Learning, Kubernetes, Finance, Java, Public Speaking, Problem Solving",Jalandhar,4,20000,85,Disabled
+105,Nagy-Chawla ,HealthTech,"SQL, Kubernetes, Docker, Leadership, Finance, Marketing",Howrah,3,20000,25,Rural Students
+106,"Anne, Karpe and Sathe",Space Tech,"Java, Finance, Excel, SQL, Deep Learning, Kubernetes",Erode,3,5000,35,Women
+107,Ramaswamy and Sons,Tourism,"SQL, CAD, Excel, Docker, Leadership, Java, C++, Deep Learning, Kubernetes, Cloud",Khora ,4,10000,0,SC/ST
+108,"Patel, Sibal and Bahl",Cyber Law,"Marketing, Machine Learning, Excel, Deep Learning, Communication, Public Speaking",Phagwara,7,100000,1000,SC/ST
+109,"Bhattacharyya, Palla and Bhavsar",Smart Cities,"Problem Solving, Statistics, SQL, Cloud, Design, Communication, C++, Deep Learning, Finance",Bhalswa Jahangir Pur,5,50000,16,Rural Students
+110,Borra Ltd,Film Industry,"Excel, Time Management, Machine Learning, C++, Statistics, Public Speaking",Kishanganj,10,5000,7,Disabled
+111,Mane Group,Design,"Python, Cloud, Statistics, Communication, Kubernetes",Jamshedpur,9,100000,42,Disabled
+112,Shan PLC,AI Ethics,"Deep Learning, Excel, CAD, Java, Marketing, Communication, Leadership, Docker, C++",Patiala,12,20000,44,Rural Students
+113,"Sahni, Rama and Dutt",Cybersecurity,"Problem Solving, Cloud, Marketing, SQL, CAD",Hindupur,8,100000,94,Disabled
+114,Atwal-Dugar,Testing,"Marketing, Machine Learning, Cloud, Time Management, Design, SQL, Leadership, Communication",Ranchi,12,5000,5000,SC/ST
+115,"Gandhi, Tailor and Nagar",Retail,"Public Speaking, Finance, SQL, CAD, Statistics, Communication, Marketing, Problem Solving, Python, Excel",Giridih,11,20000,5000,Rural Students
+116,"gara, bhasin and rau",Pharmaceuticals,"Statistics, Design, Finance, Deep Learning, Marketing",Rajahmundry,7,0,46,Rural Students
+117,Parmer PLC,Energy,"Design, Leadership, Excel, CAD, Finance, Communication, Deep Learning, Cloud, Python",Ajmer,12,0,45,Disabled
+118,,MedTech,"Deep Learning, Statistics, CAD, Python, Leadership, C++",Kolkata,7,100000,4,SC/ST
+119,jayaraman llc,Meteorology,"CAD, Deep Learning, Communication, Machine Learning, Time Management, Finance, Kubernetes, Public Speaking, Statistics, SQL",Saharsa,10,100000,100,Disabled
+120,Rana-Kala,Marine Biology,"Leadership, Finance, CAD, Time Management, Public Speaking, Machine Learning, Excel, Problem Solving",Anantapuram,3,0,86,Disabled
+121,Wason Inc,Public Health,"C++, Statistics, Machine Learning, Marketing, Public Speaking",Madanapalle,8,0,33,
+122,"karpe, rege and krishnamurthy",Astrophysics,"Cloud, Time Management, Java, Machine Learning, Deep Learning, Excel, Kubernetes",Tiruchirappalli,12,100000,5000,Women
+123,,Genomics,"Time Management, Marketing, Python, Leadership, CAD, Excel, Design, Problem Solving",Guna,5,10000,29,Women
+124,Radhakrishnan Ltd,GovTech,"Leadership, CAD, Marketing, SQL, Communication",Aligarh,9,100000,36,Disabled
+125,Bedi Group,Genomics,"CAD, Docker, Finance, Java, Kubernetes, Problem Solving, Leadership",Bahraich,9,10000,0,SC/ST
+126,setty-balay,Railways,"Design, Leadership, Finance, Communication, SQL, Deep Learning, Excel, Problem Solving, Java",Orai,10,20000,1000,Disabled
+127,"Verma, Agrawal and Kaur",Civil Services,"C++, Statistics, Finance, SQL, Public Speaking",Gorakhpur,6,100000,5000,Women
+128,Nigam PLC,Energy,"Leadership, SQL, Marketing, Python, Design, Cloud, Machine Learning",Hajipur,4,100000,96,
+129,Bhatti PLC,Urban Planning,"Marketing, Java, Finance, C++, Machine Learning, Statistics",Allahabad,3,5000,66,Disabled
+130,Choudhry LLC,Marine Biology,"Problem Solving, Machine Learning, Communication, Deep Learning, Java, Statistics, Python, Kubernetes, Cloud, C++",Korba,9,100000,82,
+131,"Chaudhary, Loyal and Sule",Space Tech,"Kubernetes, SQL, Java, Docker, Communication",Bhilwara,5,10000,76,SC/ST
+132,Dara LLC,Gaming,"Time Management, Communication, SQL, Python, Marketing, Kubernetes",Rohtak,11,100000,77,Disabled
+133,"Setty, Sane and Dugar",Sales,"Marketing, Excel, Design, Python, Leadership",Katihar,7,10000,0,Women
+134,"Rao, Khosla and Buch",GovTech,"Public Speaking, Marketing, Kubernetes, Deep Learning, Java",Ratlam,8,100000,5000,Women
+135,Gill Group,AI & ML,"Time Management, Finance, Marketing, Python, Public Speaking, C++, Kubernetes, Docker",Rajahmundry,6,0,0,
+136,Doctor-Keer,Forensics,"Time Management, Deep Learning, Docker, Machine Learning, Marketing, Statistics, Cloud, Finance, Communication",Medininagar,6,100000,9,Disabled
+137,"Wable, Maharaj and Khare",Construction,"Machine Learning, Leadership, Excel, Statistics, C++, Time Management",Malegaon,6,0,2,SC/ST
+138,Dada-Batra,Hospitality,"CAD, Cloud, Java, Python, SQL, Marketing, Machine Learning, Excel, Finance",Etawah,4,100000,12,SC/ST
+139,pandey ltd,LawTech,"Problem Solving, Time Management, Finance, Docker, Statistics, C++, Kubernetes, Deep Learning, Java",Nadiad,12,50000,60,Women
+140,Bal and Sons,DevOps,"Public Speaking, Statistics, CAD, Java, Machine Learning",Davanagere,9,0,22,Disabled
+141,Bhatti-Bandi,Mining,"Problem Solving, Cloud, C++, Java, Deep Learning",Faridabad,7,20000,0,Disabled
+142,Baria LLC,Chemical Engineering,"Java, Time Management, Problem Solving, Finance, Machine Learning, C++",New Delhi,8,100000,0,SC/ST
+143,Raju-Sachdev,Robotics,"SQL, Marketing, Time Management, Docker, Design, Cloud, Kubernetes",Miryalaguda,12,10000,0,
+144,Grewal-Maharaj,Climate Change,"Communication, SQL, C++, Statistics, Leadership, Excel, Machine Learning, Python, Java",Nandyal,9,10000,33,Disabled
+145,Ravel Ltd,Quantum Computing,"Leadership, SQL, Public Speaking, Statistics, C++, Time Management, Machine Learning, Kubernetes",Bardhaman,3,0,40,
+146,"Peri, Mammen and Puri ",Astrophysics,"Problem Solving, Cloud, Python, CAD, Statistics, Machine Learning, Time Management",Haridwar,11,10000,1000,Disabled
+147,Sachdeva Inc,Blockchain,"Java, Deep Learning, Communication, SQL, C++, Leadership, Marketing, Cloud, Finance, Excel",Bhubaneswar,3,0,56,Rural Students
+148,Kapoor Ltd,Anthropology,"Leadership, Finance, C++, Public Speaking, Time Management, Excel, CAD, Deep Learning",Dhanbad,12,50000,0,Disabled
+149,Vig-Deo,Gaming,"SQL, Excel, Deep Learning, C++, Public Speaking, Statistics",Tiruchirappalli,8,50000,0,Women
+150,Mody-Lad,DevOps,"Problem Solving, Design, Python, Time Management, Statistics, Marketing, Finance, Excel, Kubernetes, Docker",Ajmer,3,0,5000,Disabled
+151,"Bansal, Chhabra and Chahal",DevOps,"Design, Communication, Finance, Excel, SQL, Statistics, Leadership",Kharagpur,6,0,1000,SC/ST
+152,Khatri LLC,Marketing,"CAD, SQL, Machine Learning, Finance, Deep Learning, Cloud, Time Management",Tiruchirappalli,6,100000,0,Disabled
+153,Suresh Group,Cyber Law,"Statistics, Design, Communication, Time Management, Machine Learning, Excel, CAD, Public Speaking, Python, Java",Bardhaman,7,50000,22,
+154,"Palla, Garg and Barad",Forestry,"Excel, Cloud, Python, Finance, Kubernetes, Time Management, Docker",Rewa,7,20000,5000,Women
+155,"Sabharwal, Kala and Sarin",Mining,"Statistics, Public Speaking, Design, SQL, CAD, Machine Learning, Leadership, Python, Problem Solving",Malda,10,100000,1,Rural Students
+156,"verma, sarma and bhandari",Environment,"C++, Docker, Problem Solving, Java, Python, Time Management",Kakinada,11,5000,5000,Rural Students
+157,"Keer, Kapur and Manne",Marine Biology,"Time Management, Design, Python, Communication, SQL, CAD, Leadership, C++, Kubernetes, Public Speaking",Giridih,9,10000,5000,SC/ST
+158,"Pau, Sidhu and Dayal",Energy,"Statistics, Cloud, Marketing, Design, Deep Learning, Finance, Time Management",Erode,7,10000,21,Women
+159,Bassi-Yohannan ,Nursing,"Leadership, Finance, Design, Cloud, Java, CAD",Allahabad,12,5000,22,Women
+160,Lala Group,AI & ML,"Cloud, Problem Solving, Design, Excel, CAD, Leadership, Time Management, SQL, Public Speaking",Deoghar,10,10000,5000,Rural Students
+161,Thaker-Chandran,DevOps,"Marketing, CAD, Leadership, Public Speaking, Communication",Alwar,11,10000,68,
+162,jhaveri group,FinTech,"Java, Public Speaking, Leadership, Kubernetes, Design, Problem Solving, Communication, Python",Vijayanagaram,9,0,32,SC/ST
+163,kulkarni plc,Child Development,"Cloud, Problem Solving, Python, Public Speaking, Leadership, SQL",Baranagar,11,5000,0,
+164,"Barad, Sridhar and Bansal",Government,"SQL, Excel, Machine Learning, Statistics, Marketing, C++, Deep Learning, Time Management",Tiruchirappalli,6,50000,0,SC/ST
+165,"De, Butala and Srinivas",Fashion,"Docker, Communication, Marketing, Design, Deep Learning, C++, SQL",Alappuzha,10,20000,0,Rural Students
+166,Ramakrishnan Group,Education,"Problem Solving, Marketing, SQL, Deep Learning, Finance, Design",Jamnagar,11,20000,68,Rural Students
+167,"Ahuja, Gade and Sinha",MedTech,"Marketing, Deep Learning, Leadership, Docker, Statistics, Cloud, Communication, Kubernetes, CAD",Nadiad,4,50000,92,
+168,Patla Group,Logistics,"Statistics, Communication, CAD, Problem Solving, Docker",Maheshtala,10,50000,69,Women
+169,sastry plc,E-commerce,"Statistics, C++, Java, CAD, Design, Kubernetes, Leadership, Cloud, Marketing",Mahbubnagar,8,5000,5000,SC/ST
+170,Sampath-Shroff,Environment,"Kubernetes, SQL, Python, Marketing, C++, Docker",Ratlam,9,10000,5000,SC/ST
+171,Morar and Sons,DevOps,"Communication, Finance, CAD, Marketing, Leadership, SQL",Alappuzha,4,5000,79,
+172,"Mohanty, Ahuja and Shukla",Child Development,"Python, CAD, C++, Statistics, Cloud",Guntur,8,5000,27,
+173,"Lal, Tata and Balakrishnan",Nanotech,"Problem Solving, Cloud, C++, Statistics, Time Management, CAD, Deep Learning",Thanjavur,7,20000,24,
+174,Soman Group,Insurance,"C++, Problem Solving, Deep Learning, Statistics, Communication, Public Speaking, Cloud",Vellore,12,10000,97,Rural Students
+175,Anne-Hegde ,Urban Planning,"Problem Solving, Leadership, Python, CAD, Cloud, SQL, Excel",Gandhidham,3,100000,5000,SC/ST
+176,Narula Inc,Retail,"Time Management, CAD, Design, Marketing, Leadership",Avadi,6,50000,43,Women
+177,"Tandon, Tailor and Keer",Advertising,"Cloud, Python, Docker, Leadership, C++, Public Speaking, Excel, Problem Solving",Belgaum,8,5000,0,Rural Students
+178,Singh-Sagar,Defense,"Excel, C++, CAD, Design, Communication, Cloud, Marketing",Madanapalle,6,0,5000,Women
+179,Ahluwalia-Nazareth,Meteorology,"SQL, Leadership, Docker, Excel, Design, Communication, Kubernetes",Raichur,12,100000,79,Disabled
+180,"Parsa, Bose and Deshmukh",GovTech,"Problem Solving, Excel, Java, Kubernetes, Leadership, Communication, C++, Finance",Gandhidham,11,20000,5000,Women
+181,"Kapur, Kara and Misra",NGO,"Docker, Deep Learning, SQL, Design, Problem Solving, Statistics, Excel",Bilaspur,10,50000,5000,
+182,"Mani, Basu and Buch",Mining,"Marketing, SQL, Problem Solving, Excel, Python, Statistics, Finance, Kubernetes",Tiruvottiyur,8,0,0,Disabled
+183,Narain Group,Oceanography,"Time Management, Kubernetes, Statistics, Deep Learning, C++, Java, Finance",Nagaon,6,10000,85,SC/ST
+184,Arya-Ray ,Social Work,"Docker, Excel, C++, Kubernetes, Java, Problem Solving, Cloud, Communication, Python",Khandwa,10,20000,1000,Women
+185,"Bhandari, Sawhney and Warrior",Nursing,"Marketing, Kubernetes, CAD, SQL, Design",Jhansi,10,10000,32,Rural Students
+186,Sangha-Sengupta,Cybersecurity,"Statistics, Machine Learning, Deep Learning, Cloud, Leadership",Meerut,5,5000,5000,Rural Students
+187,Jaggi Inc,Robotics,"Leadership, Docker, Statistics, Public Speaking, Time Management",Tiruchirappalli,4,100000,0,Women
+188,prashad-chatterjee,Mining,"Machine Learning, Docker, Deep Learning, CAD, Finance",Dehri,11,10000,5000,
+189,Wason Inc,Meteorology,"Machine Learning, Docker, Cloud, Leadership, Problem Solving, Marketing, Python",Pudukkottai,7,10000,73,Disabled
+190,"Balan, Dara and Uppal",Tourism,"Leadership, Cloud, Finance, Design, Machine Learning, Time Management",Salem,10,50000,50,Disabled
+191,Jain Inc ,Fisheries,"Java, Time Management, Problem Solving, Leadership, Cloud, C++, Marketing, Statistics, CAD",Guwahati,9,5000,0,
+192,Bala Inc,Smart Cities,"Leadership, Statistics, Public Speaking, SQL, Machine Learning, Time Management, Python, Deep Learning, Finance",Nagercoil,8,100000,5000,Women
+193,"Oommen, Pandey and Chawla ",AI & ML,"Communication, Public Speaking, Leadership, C++, Marketing, Excel, Cloud, Java, Statistics",Jammu,8,50000,69,SC/ST
+194,"Bal, Nadig and Chanda",MedTech,"Deep Learning, Marketing, Excel, Java, SQL, Docker, Problem Solving",Raebareli,4,50000,48,Women
+195,"Barad, Edwin and Murty ",LawTech,"Cloud, CAD, C++, Statistics, Marketing, Python, Communication, Docker, Time Management",Aurangabad,6,10000,33,SC/ST
+196,Banerjee Group,E-commerce,"Cloud, Excel, Communication, Marketing, Design, Kubernetes, Leadership, Docker, CAD",Patiala,7,100000,33,SC/ST
+197,Oommen and Sons,Fashion,"Finance, Cloud, Java, Communication, Machine Learning, Excel, Python, Public Speaking, Statistics, C++",Amaravati,9,100000,57,SC/ST
+198,,Meteorology,"Python, Machine Learning, Cloud, SQL, Time Management, Communication, Public Speaking, Problem Solving, Statistics",Jamshedpur,10,0,59,Women
+199,"Lanka, Parikh and Morar",Education Policy,"Time Management, SQL, C++, Kubernetes, Finance, Public Speaking, Marketing",Sangli-Miraj & Kupwad,7,50000,1000,Disabled
+200,"Solanki, Cherian and Rajagopal",Petroleum,"Java, Statistics, Time Management, Finance, CAD, Excel, Communication, Docker, Python, Marketing",Katni,3,100000,86,SC/ST
+201,"Barad, Chandran and Kulkarni ",Government,"Leadership, Deep Learning, Cloud, Time Management, Excel, Docker, Finance",Amravati,11,0,5000,Disabled
+202,Gola Ltd,Public Health,"Design, SQL, Problem Solving, Java, Excel",Rajahmundry,12,0,23,
+203,Rattan Ltd,Renewable Energy,"Problem Solving, SQL, C++, Kubernetes, Time Management",Ludhiana,11,50000,1000,Rural Students
+204,"Chaudhry, Contractor and Salvi",FinTech,"C++, Time Management, CAD, Docker, Statistics, Deep Learning, Problem Solving, Java",Raichur,3,20000,0,
+205,"Bhat, Saran and Vohra",MedTech,"Kubernetes, Finance, Problem Solving, Excel, Leadership, CAD, Communication",Moradabad,7,20000,5000,Rural Students
+206,Bansal Inc,Construction,"Kubernetes, CAD, Public Speaking, Time Management, Java, Finance, Communication, Machine Learning, Cloud, SQL",Mau,10,20000,0,Women
+207,Kadakia LLC,Climate Change,"Java, Excel, Deep Learning, Finance, C++",Rourkela,7,0,0,Disabled
+208,,AgriTech,"Deep Learning, Kubernetes, Marketing, SQL, Cloud, Python, Communication, Statistics, Time Management",Gangtok,9,20000,0,Disabled
+209,Guha-Chaudhry,Defense,"Design, Cloud, Kubernetes, Finance, Leadership, C++, Marketing, Java",Firozabad,9,5000,28,SC/ST
+210,Kara Ltd,Sociology,"Deep Learning, Problem Solving, Leadership, Cloud, Java, Machine Learning, Design",Khandwa,7,10000,0,Disabled
+211,patil plc,Blockchain,"Design, Deep Learning, Problem Solving, Statistics, Time Management, Excel, CAD, Java, Communication, Python",Serampore,10,50000,1000,Rural Students
+212,Sampath-Maharaj,Construction,"Communication, Docker, Public Speaking, C++, Statistics, Time Management, Marketing",Aurangabad,7,10000,0,Disabled
+213,Sant and Sons,Insurance,"Public Speaking, Cloud, Time Management, Finance, C++, Java, Kubernetes",Nanded,6,50000,34,Rural Students
+214,edwin-soman,Veterinary,"Problem Solving, Kubernetes, Python, Machine Learning, Docker, SQL",Ozhukarai,10,5000,5000,SC/ST
+215,"kade, guha and ahuja",Music,"Marketing, Excel, SQL, Deep Learning, Public Speaking, Kubernetes, Statistics, C++",Chittoor,4,0,5000,Women
+216,"Din, Lall and Dayal",Sports,"Design, Finance, Python, Statistics, Time Management",Jhansi,5,0,89,Rural Students
+217,Dash-Om,Meteorology,"Machine Learning, Docker, Deep Learning, SQL, Finance, Marketing",Kulti,7,50000,5000,SC/ST
+218,"Bhargava, Gara and Bandi ",Forensics,"Public Speaking, Statistics, Cloud, SQL, Machine Learning",Sambalpur,3,100000,96,Rural Students
+219,"Sur, Jain and Soni",Psychology,"Deep Learning, Communication, Leadership, Finance, SQL, Java, Cloud, CAD, Docker, Machine Learning",Gangtok,10,10000,58,
+220,Bose-Khatri,NGO,"Public Speaking, Java, Excel, Design, Docker",Phagwara,12,100000,0,Women
+221,Tara PLC,Meteorology,"Docker, Public Speaking, C++, Kubernetes, Cloud, Communication, Finance, Python",Begusarai,5,10000,65,Rural Students
+222,,Architecture,"C++, CAD, Kubernetes, Cloud, Communication, Design, Deep Learning, SQL, Machine Learning, Marketing",Amaravati,8,5000,93,Women
+223,"Kala, Vig and Nazareth",Media,"CAD, SQL, Excel, Public Speaking, Problem Solving, Finance, Marketing, Docker, Java, Python",Bokaro,9,20000,5000,Disabled
+224,"Agate, Swamy and Prashad",Social Work,"CAD, Docker, Java, Time Management, SQL, Cloud",Sri Ganganagar,4,0,15,Rural Students
+225,Vala PLC,Film Industry,"Communication, Marketing, Java, Deep Learning, Machine Learning, Excel, Design",Satara,5,20000,86,Women
+226,Gour-Master,Dentistry,"Java, Cloud, Problem Solving, Deep Learning, Time Management, Marketing, Machine Learning, Public Speaking, Communication",Gulbarga,6,10000,30,SC/ST
+227,Bhakta-Sur,Data Science,"Statistics, Kubernetes, Excel, Leadership, Communication, Finance",Ghaziabad,5,0,48,Women
+228,Bhattacharyya-Dada,Forensics,"Deep Learning, Statistics, Docker, Leadership, Python, Finance, Communication, SQL, Machine Learning",Shivpuri,11,50000,0,SC/ST
+229,"Kashyap, Mangal and Master",Chemical Engineering,"Cloud, Statistics, Deep Learning, Kubernetes, Problem Solving, Communication, Time Management, Finance, SQL, Design",Suryapet,5,5000,1000,
+230,"Bansal, Deshpande and Loke",Robotics,"Public Speaking, Python, SQL, Docker, Excel, CAD, Design, Cloud, Communication, Machine Learning",Nagpur,6,20000,85,Disabled
+231,Dugar-Chatterjee,Manufacturing,"Problem Solving, Communication, Kubernetes, Public Speaking, SQL",Mehsana,12,20000,96,Rural Students
+232,"Goyal, Sama and Magar",Forestry,"Cloud, Java, Problem Solving, Excel, Python",Bilaspur,8,5000,0,SC/ST
+233,"Tripathi, Bajwa and Chandra",Genomics,"Problem Solving, Deep Learning, Machine Learning, Docker, C++, Communication, Marketing, CAD, Public Speaking, Java",Vellore,9,20000,5000,Women
+234,Chaudhary Inc,MedTech,"Communication, C++, Public Speaking, Cloud, Docker, Deep Learning, Marketing",Mahbubnagar,6,0,1000,Women
+235,"Nadkarni, Bumb and Bhavsar",HealthTech,"Leadership, Finance, Time Management, Excel, Kubernetes, Statistics, Problem Solving, Public Speaking, Deep Learning",Jammu,4,0,56,
+236,,Railways,"Communication, SQL, Docker, Problem Solving, Finance, Marketing, Cloud, Kubernetes, Design, Statistics",Gangtok,6,50000,21,
+237,Shankar-Nagar,Food Tech,"Problem Solving, Deep Learning, Machine Learning, Communication, C++, Statistics",Panipat,7,20000,38,Women
+238,kashyap group,Forestry,"Marketing, Cloud, Public Speaking, Docker, Statistics, CAD, Time Management, Deep Learning, Machine Learning, Kubernetes",Jaipur,9,0,72,Disabled
+239,Sharaf-Rege,FinTech,"Design, Statistics, Excel, Leadership, C++, Machine Learning",Thanjavur,10,0,63,Rural Students
+240,"Din, Kulkarni and Kalita",Design,"Kubernetes, Time Management, SQL, Statistics, Communication, Python, Docker, Java",Saharsa,8,50000,1000,Rural Students
+241,Mital LLC,Film Industry,"Finance, SQL, Problem Solving, Python, Marketing, Cloud, Communication, CAD, Design",Amravati,6,10000,12,Disabled
+242,"Jhaveri, Sarna and Chaudhari ",AgriTech,"Python, Docker, SQL, Excel, Communication",Bhatpara,5,50000,97,Disabled
+243,shan plc,Cloud Computing,"Finance, Time Management, Communication, Deep Learning, CAD, Problem Solving, Cloud",Karaikudi,4,50000,58,Disabled
+244,"Kanda, Sathe and Natarajan",EdTech,"Communication, Statistics, SQL, Finance, Design, Docker",Kadapa,6,20000,99,Women
+245,Dave LLC,Textiles,"Communication, Time Management, Python, CAD, Kubernetes, Marketing, Finance",Phagwara,4,5000,0,
+246,Toor Group,Smart Cities,"Machine Learning, Time Management, CAD, Marketing, Excel, Deep Learning, Docker",Ongole,4,100000,42,Women
+247,Bhatia-Dass,Social Work,"Leadership, C++, Machine Learning, Problem Solving, Finance, Cloud, Communication",Bettiah,5,100000,0,Women
+248,sibal ltd,Quantum Computing,"Machine Learning, Kubernetes, SQL, Leadership, Excel, C++, Communication",Surat,8,20000,98,
+249,Kade-Yogi,Blockchain,"Docker, Machine Learning, Statistics, Deep Learning, Kubernetes, Public Speaking, Excel, Cloud",Fatehpur,5,100000,52,Rural Students
+250,Keer Ltd,FinTech,"Docker, Cloud, C++, Kubernetes, Finance",Phagwara,6,10000,99,Rural Students
+251,"Golla, Bath and Nagar",Aviation,"Excel, Deep Learning, Java, Problem Solving, C++",Guwahati,7,0,80,Women
+252,"Ahuja, Sachar and Deo",Space Tech,"Design, SQL, Python, C++, Cloud",Satara,8,10000,7,Women
+253,Venkataraman Group,Biotech,"Time Management, Docker, Kubernetes, Statistics, Leadership",Bareilly,6,100000,22,Rural Students
+254,Modi-Bail,Automobile,"Design, Leadership, Deep Learning, CAD, Kubernetes",Motihari,11,100000,15,Rural Students
+255,"Warrior, Pandey and Sangha",Media,"Marketing, Java, Finance, Time Management, Design, Statistics, Communication, Leadership, Problem Solving, CAD",Mahbubnagar,9,0,5000,
+256,"Sridhar, Palla and Chahal",Anthropology,"Deep Learning, Design, Machine Learning, Time Management, Java, CAD, SQL, Leadership, Public Speaking, Kubernetes",Agartala,11,10000,5,Women
+257,Vala-Sarin,Software Engineering,"CAD, Deep Learning, Statistics, Java, Cloud, Kubernetes, Public Speaking, Docker, Design, Excel",Bhimavaram,9,10000,1,
+258,Oza Inc,Biotech,"C++, CAD, Statistics, Deep Learning, Machine Learning, Kubernetes, SQL, Java",Bidar,7,20000,5000,SC/ST
+259,Vig Group,Fashion,"Statistics, Leadership, Python, C++, Time Management, Excel, Communication, Marketing, CAD",Sonipat,3,100000,21,Disabled
+260,Raja Group,Cyber Law,"Deep Learning, Machine Learning, SQL, Kubernetes, Java, Docker, Communication",Thoothukudi,5,50000,40,Rural Students
+261,Dhaliwal-Johal ,Social Work,"Communication, Cloud, Problem Solving, CAD, Docker, Statistics, Excel, Finance",Pallavaram,7,5000,27,
+262,Bandi-Yogi,Chemical Engineering,"SQL, Design, Statistics, Kubernetes, Public Speaking, Python",Amaravati,12,50000,5000,Women
+263,"atwal, thaker and natt",Education Policy,"Public Speaking, Cloud, Docker, Deep Learning, Marketing, Communication, Excel, C++, Problem Solving, Machine Learning",Nagpur,6,0,45,SC/ST
+264,Borah Ltd,Healthcare,"C++, Cloud, Machine Learning, Communication, SQL, Kubernetes, Time Management, Design, Docker",Bhusawal,5,20000,1000,Disabled
+265,"Bassi, Seshadri and Setty",Gaming,"C++, Excel, Design, Public Speaking, Kubernetes, Deep Learning, Docker, Problem Solving, Cloud",Dibrugarh,9,5000,5000,Disabled
+266,"Gaba, Kumer and Muni",AR/VR,"Finance, CAD, Public Speaking, Problem Solving, Python, Java, Machine Learning",Bhalswa Jahangir Pur,11,5000,77,SC/ST
+267,Saraf PLC,Marine Biology,"Marketing, C++, Problem Solving, Docker, SQL, Time Management, Leadership, Communication, Machine Learning",Adoni,11,0,53,SC/ST
+268,"Saini, Shenoy and Vasa",Textiles,"Python, Deep Learning, SQL, CAD, Machine Learning, Communication, Excel, Kubernetes, Java, Docker",Bikaner,10,0,24,
+269,Pau Ltd ,Gaming,"Communication, Java, Machine Learning, Marketing, Design, Excel, Public Speaking, Kubernetes, Deep Learning",Jalandhar,4,10000,5000,
+270,"Arya, Chanda and Bansal",Telecom,"Cloud, Java, Deep Learning, Statistics, Marketing, Machine Learning, C++",Kishanganj,4,0,71,Disabled
+271,Mall-Raj,AR/VR,"Design, Java, Leadership, Marketing, Finance, Communication, Kubernetes, Statistics, Docker",Surat,12,50000,65,SC/ST
+272,"Solanki, Kulkarni and Bir",Environment,"Machine Learning, SQL, Python, Marketing, CAD",Jamnagar,6,5000,47,Disabled
+273,Gaba-Bhalla,Legal,"Design, Excel, Statistics, Docker, Finance, Deep Learning, C++, Marketing",Kolhapur,7,50000,1000,SC/ST
+274,Tripathi-Cheema,Cyber Law,"Deep Learning, Statistics, CAD, Cloud, Problem Solving, Python",Bidhannagar,6,10000,19,
+275,mittal-sodhi,Space Research,"Deep Learning, Machine Learning, Public Speaking, SQL, Java, Python, Statistics",Thrissur,6,0,41,Rural Students
+276,Sem-Nagarajan,Neuroscience,"Java, Finance, Leadership, Design, Kubernetes, SQL, Problem Solving, Communication, Deep Learning",Ajmer,9,50000,1000,
+277,Bhatti-Mann,Government,"Design, SQL, Docker, Machine Learning, Time Management, Deep Learning",Jalgaon,6,0,66,SC/ST
+278,"Ratta, Dutt and Mall",AI Ethics,"Public Speaking, Python, Design, Deep Learning, C++, Excel, Finance, Problem Solving",Hyderabad,11,5000,34,
+279,Ravi-Rajan,HealthTech,"Java, Deep Learning, Python, C++, Docker, CAD, Machine Learning, Time Management, Excel, Finance",Sangli-Miraj & Kupwad,11,0,0,Women
+280,Kalita PLC,Petroleum,"Marketing, Public Speaking, Finance, CAD, C++, Statistics, SQL, Time Management, Leadership",Madanapalle,3,0,28,Rural Students
+281,mishra-madan,Marketing,"Time Management, Design, Excel, Kubernetes, SQL, Finance",Junagadh,5,100000,1000,Rural Students
+282,Kapur-Chokshi,Space Tech,"Docker, Time Management, Cloud, Statistics, Machine Learning",Lucknow,8,0,5000,
+283,Rama Group,Bioinformatics,"Marketing, Leadership, Statistics, Cloud, Docker, CAD",Ambarnath,9,20000,5000,
+284,Vala Ltd ,Petroleum,"Marketing, Kubernetes, C++, Docker, Python, Machine Learning, Problem Solving, Cloud",Kavali,7,50000,28,SC/ST
+285,"Dass, Buch and Dayal ",Agriculture,"Public Speaking, Design, CAD, Statistics, Marketing, Deep Learning",Siwan,9,100000,5000,Disabled
+286,"Bakshi, Puri and Vaidya",FinTech,"Docker, CAD, Communication, Problem Solving, SQL, Time Management",Anantapuram,10,20000,1000,Disabled
+287,Kuruvilla-Sehgal,Automobile,"Deep Learning, CAD, Design, Java, Cloud, Docker, C++, Excel",Alappuzha,9,5000,1000,SC/ST
+288,Boase-Shere ,Telecom,"Kubernetes, Time Management, Design, Excel, CAD",Gurgaon,12,100000,5000,SC/ST
+289,Dora Inc,AgriTech,"CAD, Machine Learning, C++, Time Management, Python, Design, Marketing, Finance, Public Speaking",Silchar,3,5000,1000,SC/ST
+290,"Gade, Nagar and Venkatesh ",Media,"C++, Machine Learning, Finance, Time Management, Deep Learning, Communication, Cloud, Marketing",Suryapet,5,5000,1000,Disabled
+291,Kota-Korpal,Energy,"Communication, CAD, Marketing, Kubernetes, Statistics, Time Management, C++, Finance, SQL, Java",Jodhpur,11,5000,5000,Rural Students
+292,"Sehgal, Raju and Saini",NGO,"Docker, Leadership, Public Speaking, Kubernetes, Machine Learning, Time Management, Java, Deep Learning, Excel, CAD",Tiruvottiyur,11,20000,3,Women
+293,Rajan LLC,Climate Change,"Time Management, Leadership, Java, Python, Communication, Marketing, Statistics, Cloud",Nellore,11,100000,0,
+294,Mohanty PLC,Chemical Engineering,"Time Management, Kubernetes, Problem Solving, C++, Communication, Statistics",Katni,10,10000,99,
+295,Dutt-Walla,Quantum Computing,"Design, Time Management, Public Speaking, SQL, Marketing",Ahmedabad,10,10000,5000,Women
+296,Pandya-Peri,AI Ethics,"C++, Problem Solving, Design, Finance, Kubernetes, Excel, Machine Learning, Python",Jamshedpur,5,20000,5000,
+297,Ravi-Dhar,Public Policy,"SQL, Problem Solving, Design, Communication, Deep Learning",Unnao,10,100000,92,Women
+298,Ganesh-Goswami,Social Work,"Problem Solving, Communication, Deep Learning, Java, Python",Nanded,4,100000,18,Disabled
+299,Murthy LLC,Blockchain,"SQL, Design, Communication, Finance, Public Speaking, Kubernetes, Marketing, Problem Solving, Java",Raebareli,5,50000,27,Women
+300,Bakshi LLC,Meteorology,"Statistics, Java, Excel, Problem Solving, Public Speaking, Cloud, Kubernetes, Docker, Python, Leadership",Jalgaon,5,0,5000,Rural Students
+301,"Wali, Wali and Babu",Space Research,"Deep Learning, Docker, Design, SQL, Problem Solving, Cloud, Time Management, Leadership",Silchar,9,100000,83,
+302,Dar LLC,Dentistry,"Python, Problem Solving, C++, Machine Learning, Leadership",Khammam,3,5000,38,Rural Students
+303,"Sandal, Kala and Dada",LawTech,"C++, Kubernetes, Leadership, Java, SQL, CAD, Communication, Excel, Python",Ludhiana,8,20000,1000,Disabled
+304,Nanda-Biswas,Urban Planning,"Kubernetes, Marketing, Time Management, Design, Statistics, Docker, CAD, Python, Cloud",Warangal,7,0,5000,Rural Students
+305,Deol and Sons,HR,"Public Speaking, Kubernetes, Java, Statistics, Communication, CAD, C++",Raichur,7,50000,98,Disabled
+306,"Gola, Roy and Balan",AgriTech,"Communication, Cloud, Public Speaking, Excel, Docker, Leadership, Problem Solving",Chennai,4,100000,5000,
+307,Banik-Merchant,Psychology,"Leadership, SQL, Python, Finance, Marketing, C++, Problem Solving, Machine Learning",Amravati,10,20000,59,Disabled
+308,"Sehgal, Pillai and Shenoy",Agriculture,"Machine Learning, Deep Learning, C++, Java, Finance, Docker, Kubernetes",Asansol,9,100000,33,Rural Students
+309,Majumdar-Wali,Public Policy,"SQL, Deep Learning, Design, Cloud, Excel",Morbi,7,10000,0,SC/ST
+310,"Bhagat, Wali and Gour",Marine Biology,"Statistics, Deep Learning, Marketing, SQL, Docker, Java, CAD, Design, Leadership, Finance",Jaunpur,6,0,5000,
+311,Chopra-Chandra,Tourism,"Finance, Communication, Machine Learning, Python, SQL, Problem Solving, Marketing",Mahbubnagar,6,20000,15,Rural Students
+312,Luthra and Sons,Legal,"Statistics, Cloud, Marketing, Machine Learning, Python, Kubernetes, Finance, Excel, Docker, Problem Solving",Adoni,3,0,89,SC/ST
+313,Cherian PLC,Design,"Python, Communication, Deep Learning, Statistics, Finance, Leadership, Public Speaking, Marketing, Excel",Thoothukudi,8,0,5000,
+314,"Pall, Memon and Saxena",Smart Cities,"Design, Excel, Machine Learning, CAD, Communication, Problem Solving, Marketing",Chittoor,7,50000,68,SC/ST
+315,Prabhu LLC,Architecture,"C++, Time Management, Excel, Problem Solving, CAD, Java",Panipat,9,50000,50,Rural Students
+316,Bobal PLC,Tourism,"Problem Solving, Design, Leadership, Excel, Deep Learning, Kubernetes, Public Speaking",Bilaspur,6,100000,15,Women
+317,Iyengar-Raja,Education Policy,"Docker, Time Management, Marketing, Public Speaking, Excel, Kubernetes, Design, Deep Learning",Machilipatnam,10,5000,96,SC/ST
+318,"Uppal, Prasad and Khurana",Smart Cities,"CAD, Excel, Docker, Problem Solving, C++, Marketing, Finance, SQL",Siwan,5,50000,5000,
+319,Kata-Vora,Nursing,"Problem Solving, CAD, Cloud, Leadership, Deep Learning, SQL, Communication",Secunderabad,11,10000,78,SC/ST
+320,Desai PLC,E-commerce,"Time Management, Docker, Machine Learning, Excel, Finance, Java, Leadership, Kubernetes, Statistics",Kirari Suleman Nagar,7,10000,5000,Disabled
+321,Som Group,Meteorology,"Finance, Design, Cloud, Problem Solving, Machine Learning, Excel, Python, Communication",Bahraich,11,5000,97,Disabled
+322,Comar-Taneja,E-commerce,"Time Management, Statistics, Cloud, Leadership, Communication, C++, Machine Learning, SQL, CAD, Public Speaking",Sambalpur,12,10000,0,Women
+323,Buch Ltd,Blockchain,"Java, SQL, Problem Solving, Finance, Statistics, CAD, Marketing, Public Speaking, Excel, Machine Learning",Sri Ganganagar,12,50000,86,SC/ST
+324,"Chhabra, Ramaswamy and Goda",Bioinformatics,"Deep Learning, Leadership, Problem Solving, Cloud, Design, Communication, CAD, Python, Finance, C++",Maheshtala,12,50000,5000,Women
+325,Arora-Dubey,Deep Learning,"Finance, Cloud, CAD, C++, Statistics",Morbi,6,10000,63,
+326,Nair-Deshmukh,Software Engineering,"Docker, Machine Learning, Statistics, C++, Problem Solving, Excel, Communication, CAD, Leadership",Kota,12,100000,29,
+327,"Sachdev, Mitra and Chakrabarti",Smart Cities,"CAD, Cloud, Kubernetes, Communication, Deep Learning, C++, Marketing, Problem Solving, Machine Learning",Jhansi,11,100000,9,Disabled
+328,dugar and sons,Defense,"Public Speaking, C++, Time Management, Communication, Cloud, Machine Learning",Jhansi,9,50000,6,SC/ST
+329,Mannan-Thakkar,Marketing,"Excel, Design, Docker, Cloud, CAD, Communication",Nellore,10,10000,87,SC/ST
+330,Upadhyay-Shanker,Neuroscience,"Leadership, Python, Excel, Problem Solving, Statistics, Kubernetes, SQL, Java",Proddatur,9,10000,5000,Women
+331,Kata Ltd,Education Policy,"Excel, Java, CAD, C++, Public Speaking, Docker, Machine Learning, Kubernetes, Deep Learning",Alwar,11,50000,1000,Women
+332,Bir Inc,Renewable Energy,"C++, Deep Learning, Java, Public Speaking, Machine Learning",Satara,4,50000,5000,Women
+333,Kuruvilla-Mallick,Marketing,"Finance, Public Speaking, Python, Deep Learning, Marketing, Kubernetes",Gandhinagar,9,50000,1000,Rural Students
+334,Ravel-Arya,AR/VR,"Design, Excel, Kubernetes, Leadership, Java, SQL, Python",Bhiwani,11,10000,0,
+335,Sarma-Dixit,Automobile,"Python, Leadership, Deep Learning, Design, Communication, Finance",Bhopal,6,5000,12,SC/ST
+336,"Solanki, Kothari and Sharaf",Healthcare,"Docker, Cloud, Design, Java, Leadership, Excel, Problem Solving, Statistics, Deep Learning",Erode,3,100000,60,Disabled
+337,Thaker Inc,Aviation,"CAD, Machine Learning, Problem Solving, Finance, Docker, Marketing, Leadership, Public Speaking",Kochi,11,100000,25,Women
+338,,Robotics,"Cloud, Statistics, Kubernetes, Public Speaking, Finance, Communication, Leadership, Excel",Chittoor,3,20000,1,
+339,Parsa and Sons,Banking,"Python, Statistics, Machine Learning, Excel, Deep Learning, Time Management, Cloud, Public Speaking, Marketing, Kubernetes",Tenali,3,5000,13,Disabled
+340,"Bala, Jani and Bajaj",Electronics,"Docker, Deep Learning, Communication, Cloud, CAD, Java",Saharsa,10,100000,1000,Women
+341,"Balakrishnan, Loyal and Nadig",Textiles,"Kubernetes, SQL, Docker, C++, Finance, Communication, Excel, Public Speaking",Raurkela Industrial Township,9,5000,49,Women
+342,Pandey PLC,Gaming,"Design, Java, Finance, Time Management, Marketing",Etawah,5,100000,64,SC/ST
+343,"Ahluwalia, Chana and Ravi",Logistics,"Finance, Statistics, Deep Learning, Communication, Kubernetes, Marketing, Problem Solving, Cloud, Java, Time Management",Siwan,10,20000,18,SC/ST
+344,Borah-Dada,Cloud Computing,"Python, CAD, SQL, Public Speaking, Cloud, Leadership, Design, Kubernetes",Siliguri,6,10000,24,Rural Students
+345,Saraf Group,Climate Change,"Marketing, Statistics, Communication, Public Speaking, Leadership, Machine Learning",Chinsurah,4,0,73,
+346,"Sangha, Aggarwal and Natarajan",Environment,"Problem Solving, Statistics, Cloud, Communication, Leadership",Danapur,3,0,99,Women
+347,Goswami LLC,AR/VR,"Excel, Docker, Design, Leadership, Deep Learning",Amroha,11,100000,5000,SC/ST
+348,Chakraborty-Ganesan,Urban Planning,"Python, Problem Solving, Leadership, CAD, Marketing, Finance, Public Speaking, C++",Kirari Suleman Nagar,12,20000,5000,Women
+349,,Mining,"Excel, Public Speaking, Machine Learning, Leadership, Cloud, C++, Time Management, Marketing",Nashik,10,100000,54,
+350,"Mittal, Naidu and Sarma",Dentistry,"Machine Learning, Finance, Marketing, Deep Learning, Excel, Statistics",Chittoor,10,50000,31,SC/ST
+351,Raman PLC,Architecture,"SQL, Deep Learning, Problem Solving, Java, C++, Docker, Machine Learning, Excel",Akola,5,10000,69,
+352,Morar-Chakrabarti,Construction,"Design, Marketing, Time Management, SQL, Java, Docker",Chapra,8,50000,1000,Disabled
+353,Dave Inc,Journalism,"Design, SQL, Communication, Deep Learning, Cloud, Excel, Kubernetes, Problem Solving",North Dumdum,11,10000,34,Disabled
+354,Sundaram Inc,Education Policy,"Cloud, Deep Learning, Problem Solving, Leadership, Docker, Time Management, C++, Marketing",Kumbakonam,7,5000,85,
+355,"Shankar, Tripathi and Uppal",Public Health,"Leadership, Docker, Excel, Cloud, Design, Machine Learning, Public Speaking, Deep Learning, Marketing, Statistics",Mau,6,0,29,Rural Students
+356,Gaba Ltd,Public Health,"CAD, Python, Leadership, Design, Finance, SQL, Kubernetes, Excel, Statistics, Machine Learning",Sri Ganganagar,7,0,5000,SC/ST
+357,"Raju, Sachdev and Shankar",Sports,"Time Management, Statistics, Leadership, Machine Learning, Java, SQL, Excel, Problem Solving",Madurai,7,20000,60,SC/ST
+358,Nadkarni-Minhas ,Advertising,"Java, Deep Learning, Docker, Problem Solving, Leadership, Kubernetes, SQL, Excel",Machilipatnam,6,100000,2,Rural Students
+359,Varma Ltd,Deep Learning,"Finance, Design, Communication, Java, Python",Karaikudi,9,50000,16,
+360,"Pant, Randhawa and Koshy",AI & ML,"Leadership, C++, Python, Kubernetes, Machine Learning, Finance, Deep Learning, Statistics",South Dumdum,3,50000,88,Disabled
+361,Lad Inc,Cybersecurity,"Excel, Leadership, SQL, Docker, Communication, C++, Kubernetes, Statistics, Machine Learning",Tiruppur,8,10000,45,SC/ST
+362,"Goda, Bava and Lata",Smart Cities,"Problem Solving, Cloud, Public Speaking, Machine Learning, Time Management, Design, Finance, Leadership, Deep Learning, Docker",Shivpuri,6,50000,5000,Rural Students
+363,Borah-Sahota,Nanotech,"CAD, Kubernetes, Leadership, Statistics, Docker, Deep Learning, SQL, Problem Solving, Python",Siliguri,6,50000,5000,SC/ST
+364,"Devi, Guha and Khare",Marine Biology,"Deep Learning, Excel, SQL, Docker, Problem Solving, Marketing, Communication, Finance, Public Speaking, Statistics",Udaipur,9,0,73,Women
+365,Bakshi-Anne,NGO,"Kubernetes, Python, Excel, Java, SQL, Deep Learning, Finance, Cloud, Design",Guwahati,4,10000,5,Disabled
+366,"Joshi, Mahal and Sood",Hospitality,"Cloud, C++, Python, Java, Public Speaking",Varanasi,3,10000,88,SC/ST
+367,Murthy-Dara,Testing,"Design, SQL, Deep Learning, Java, Finance, Cloud, Time Management, Docker, Excel",Guntur,6,100000,100,Rural Students
+368,"Baral, Ganesh and Mital",Environment,"Java, Docker, SQL, Machine Learning, Public Speaking, Finance, C++",Baranagar,10,100000,61,
+369,Sahni Inc,Anthropology,"Statistics, Finance, Marketing, SQL, Machine Learning, Python",Ramgarh,9,20000,77,Rural Students
+370,"Sabharwal, Rajagopalan and Soni",Neuroscience,"Machine Learning, C++, Cloud, Time Management, Design, Leadership, Java, Kubernetes",Nagpur,7,0,50,Disabled
+371,Choudhury-Pandit,AR/VR,"Time Management, Java, Deep Learning, Public Speaking, Cloud, Design, Machine Learning, Problem Solving, SQL, C++",Tirupati,3,50000,5000,
+372,"Sethi, Mittal and Sani",Journalism,"CAD, Docker, Deep Learning, Public Speaking, SQL, Cloud, Finance, Leadership, Problem Solving",Dhule,11,20000,33,SC/ST
+373,"Bahl, Buch and Rajagopal",Media,"Leadership, C++, Python, CAD, Communication, Cloud, Marketing, Finance",Hosur,4,10000,0,Disabled
+374,"Palla, Kala and Bhagat",Chemical Engineering,"Problem Solving, Communication, Finance, Deep Learning, Public Speaking, Leadership",Guntakal,12,20000,42,
+375,"amble, tiwari and soman",DevOps,"Leadership, Python, Marketing, CAD, Public Speaking, Machine Learning, Cloud, Java",Bhavnagar,7,5000,5000,Disabled
+376,"Sekhon, Rau and Dua",Urban Planning,"C++, Excel, Java, Time Management, Finance, Kubernetes, Design, Statistics, Leadership, Problem Solving",Motihari,10,10000,0,Women
+377,"Ramakrishnan, Lad and Narain",Sales,"Statistics, Time Management, Java, Marketing, Design, Communication, C++",Shivpuri,3,20000,1000,Rural Students
+378,"Sant, Singh and Randhawa",Marine,"Docker, C++, Leadership, Excel, Python, CAD",New Delhi,4,20000,1000,Rural Students
+379,Uppal PLC ,Blockchain,"Python, Leadership, Statistics, Time Management, Problem Solving, Marketing, Kubernetes, Finance, Cloud, Machine Learning",Rewa,5,5000,5000,Rural Students
+380,Jaggi-Talwar,Genomics,"Finance, Time Management, Excel, Public Speaking, Communication, Cloud",Morena,4,20000,5000,Women
+381,Nori Ltd,IoT,"Marketing, Deep Learning, Machine Learning, Kubernetes, Statistics, Time Management",Udaipur,12,100000,40,Women
+382,"Konda, Lad and Hora",Forensics,"Cloud, C++, Public Speaking, Design, Java, Time Management, Machine Learning, Leadership",Mathura,6,5000,79,Rural Students
+383,Choudhary-Bir,Music,"Time Management, Excel, Machine Learning, CAD, Problem Solving",Hosur,7,100000,0,
+384,"Contractor, Jayaraman and Dasgupta",Marine,"Statistics, Docker, Excel, Finance, Communication",Ambarnath,10,0,1000,
+385,Gara-Panchal,Design,"Cloud, Java, Finance, Kubernetes, Machine Learning",Mau,4,100000,1000,Rural Students
+386,Varkey-Nadig,Civil Services,"Docker, Problem Solving, SQL, Finance, Machine Learning, CAD, Excel, Deep Learning, Marketing",Pali,7,5000,0,
+387,Saini Inc,Defense,"Marketing, Public Speaking, Statistics, SQL, Python, Deep Learning, C++, Design",Davanagere,11,5000,34,Disabled
+388,,Urban Planning,"CAD, Deep Learning, Marketing, Finance, Leadership, Statistics, SQL",Bhavnagar,8,5000,0,
+389,"Dua, Thakkar and Raju",Climate Change,"Java, CAD, Statistics, Excel, Kubernetes",Dhanbad,3,20000,49,Rural Students
+390,Yogi-Bumb,Cloud Computing,"Finance, Machine Learning, CAD, Leadership, Public Speaking",Ambattur,6,100000,0,Rural Students
+391,anand ltd,TravelTech,"Public Speaking, Statistics, Finance, Deep Learning, CAD, Time Management, Docker",Arrah,5,20000,0,Rural Students
+392,,Deep Learning,"Java, Kubernetes, CAD, Communication, Leadership, Statistics, SQL, Public Speaking, Design",Nagercoil,4,10000,1000,
+393,"Grover, Deshpande and Chakraborty",IoT,"Kubernetes, Finance, Public Speaking, CAD, Docker",Ghaziabad,10,20000,1000,Disabled
+394,Kari-Varkey,DevOps,"Python, Problem Solving, Kubernetes, Statistics, Excel",Allahabad,4,100000,71,Women
+395,Borra LLC,Nursing,"Docker, Kubernetes, Leadership, C++, Deep Learning, Marketing, Public Speaking, Finance",Vijayawada,12,0,1000,Rural Students
+396,Chakraborty-Yogi,Defense,"Java, Excel, Statistics, SQL, Time Management, Design, Deep Learning, CAD",Hazaribagh,3,10000,1000,
+397,Sastry-Kumar,Defense,"Marketing, Finance, Leadership, Problem Solving, Docker",Sagar,11,10000,62,Rural Students
+398,Kaul-Lalla,HealthTech,"Finance, Java, Design, SQL, Machine Learning, Communication, Statistics, Public Speaking, Time Management",Bhilwara,9,20000,5000,Rural Students
+399,Edwin-Sengupta,TravelTech,"SQL, Machine Learning, Time Management, Design, CAD, Docker, Excel, Problem Solving, Statistics, Cloud",Naihati,9,20000,5000,Rural Students
+400,Dutta and Sons,GovTech,"Leadership, Machine Learning, Java, Docker, Statistics, C++, Public Speaking, Kubernetes",Salem,10,5000,82,
+401,Natt-Subramaniam,Chemical Engineering,"C++, Communication, Statistics, Public Speaking, Machine Learning, Leadership, Kubernetes, Python",Bongaigaon,10,100000,27,Women
+402,Shere Ltd,Anthropology,"Python, Statistics, Cloud, Machine Learning, Communication",Salem,9,5000,6,Rural Students
+403,Pradhan Inc,Design,"Communication, Python, Cloud, CAD, Leadership",Haldia,3,20000,1000,Rural Students
+404,Pau-Zacharia,Social Work,"Marketing, Leadership, Java, Excel, Deep Learning, Docker, Problem Solving, Statistics, Public Speaking",Rampur,9,10000,63,SC/ST
+405,"Naik, Verma and Ratti ",Agriculture,"Finance, Public Speaking, CAD, Java, SQL, Design, Time Management, Marketing, Machine Learning, Communication",Bhagalpur,8,10000,84,Women
+406,"Khatri, Modi and Raghavan",Civil Services,"Marketing, Statistics, Problem Solving, Excel, CAD",Mehsana,5,20000,25,Women
+407,Iyer-Murty,Mining,"Design, Public Speaking, Finance, Docker, C++, SQL, Python",Bijapur,6,0,53,
+408,Sunder Inc,Government,"Docker, Deep Learning, Excel, Problem Solving, Kubernetes, Machine Learning, Public Speaking, Time Management, SQL",Siwan,3,20000,73,Disabled
+409,,Gaming,"Marketing, Time Management, Leadership, Cloud, C++, Public Speaking, Deep Learning, Problem Solving, Communication, Statistics",Salem,5,50000,35,
+410,Deol Inc,Architecture,"Java, Leadership, CAD, Time Management, Communication, Public Speaking, Docker, Statistics, Marketing, Deep Learning",Ichalkaranji,8,100000,80,
+411,"Mangal, Madan and Kibe",Consulting,"Docker, Deep Learning, Public Speaking, Python, Problem Solving, CAD, Excel, Kubernetes, Marketing",Bhiwandi,9,100000,90,
+412,Patel Ltd,Meteorology,"Design, Leadership, Finance, Docker, Communication, Public Speaking",Faridabad,7,50000,83,
+413,"Acharya, Devi and Nadig",Nanotech,"Deep Learning, Cloud, Public Speaking, Python, Time Management, Java, Finance, Problem Solving, CAD, Machine Learning",Raichur,10,50000,49,SC/ST
+414,"Bains, Panchal and Lall",Civil Services,"Machine Learning, Leadership, Cloud, C++, Time Management, CAD, Finance, SQL",Katni,8,100000,5000,Rural Students
+415,"Ghose, Chokshi and Vyas",Neuroscience,"C++, CAD, Marketing, Excel, Deep Learning",Latur,4,10000,1000,Disabled
+416,"Kapur, Nigam and Sarna",Cloud Computing,"Python, Kubernetes, Excel, Communication, Statistics, Design",Nadiad,9,10000,83,Rural Students
+417,Hegde and Sons,Child Development,"Time Management, Leadership, Communication, Marketing, CAD, Machine Learning, Problem Solving",Erode,4,50000,0,Rural Students
+418,"Khatri, Mangal and Pau",Forensics,"SQL, Communication, Excel, Kubernetes, Marketing, CAD, Time Management",Thrissur,6,10000,1000,SC/ST
+419,Subramaniam Group,Tourism,"C++, Java, Deep Learning, Cloud, Finance, Docker, Time Management",Guna,9,10000,0,SC/ST
+420,"Sen, Magar and Ram",Logistics,"Kubernetes, Finance, Machine Learning, Python, SQL, C++, Marketing, CAD, Problem Solving",Dehradun,4,50000,56,Disabled
+421,Walia Group,Quantum Computing,"Leadership, Public Speaking, Design, Communication, Kubernetes, SQL, Python, Finance",Guwahati,4,10000,5000,
+422,Bala Group ,Gaming,"Design, Finance, Problem Solving, CAD, C++",Dehradun,9,0,0,SC/ST
+423,"Devi, Peri and Sarraf",Gaming,"Machine Learning, Kubernetes, Statistics, C++, Leadership, CAD",Khandwa,11,0,0,Disabled
+424,Borra Inc,Nanotech,"Statistics, SQL, Excel, Python, Public Speaking, Time Management, Communication, Design, Machine Learning",Gandhidham,3,50000,25,Women
+425,Dass and Sons,Fashion,"Problem Solving, Public Speaking, Java, SQL, Kubernetes, Marketing",Kanpur,7,0,5000,Rural Students
+426,Sunder-Agrawal,Biotech,"C++, CAD, Time Management, Leadership, Java, Python, Statistics, Machine Learning, Problem Solving, Kubernetes",Loni,12,5000,1000,SC/ST
+427,"Tara, Bhalla and Sur",AI Ethics,"CAD, Statistics, Deep Learning, Communication, Excel, Leadership, Kubernetes, Python, Public Speaking",Panchkula,5,0,0,Women
+428,Mukherjee LLC ,Textiles,"Statistics, SQL, Excel, Design, Kubernetes, Cloud, Public Speaking, Marketing, Finance",Chinsurah,12,0,0,Rural Students
+429,Ramanathan-Jha,Media,"Machine Learning, CAD, Leadership, Cloud, Java, Time Management, Docker, Finance, Kubernetes, Design",Katni,8,50000,5000,Disabled
+430,"Ramanathan, Chauhan and Dugar",Healthcare,"Docker, Java, Design, Machine Learning, Statistics, Problem Solving, Public Speaking",Tiruchirappalli,8,20000,0,Women
+431,Virk-Sunder,Civil Services,"C++, SQL, Marketing, Docker, Leadership, Time Management, Python, Java, Communication, Design",Morbi,12,20000,1000,Rural Students
+432,rama inc,Petroleum,"SQL, Communication, Marketing, Python, Docker",Pudukkottai,3,50000,54,
+433,Chanda and Sons,Defense,"Time Management, Leadership, Cloud, Java, Marketing",Srikakulam,3,10000,40,Disabled
+434,Gokhale LLC,HR,"Finance, Excel, Statistics, CAD, Machine Learning, SQL, Leadership, Communication, Docker, Kubernetes",Bhusawal,6,20000,73,
+435,Baral PLC,IoT,"Communication, Machine Learning, Time Management, Kubernetes, Excel, Finance, Statistics",Gopalpur,7,0,5000,Disabled
+436,Gill-Ray,EdTech,"Design, Excel, Docker, CAD, Statistics, Python, Problem Solving, Machine Learning, SQL, Deep Learning",Moradabad,11,50000,42,Disabled
+437,Choudhary-Bahri,Media,"Marketing, SQL, C++, Leadership, Docker",Medininagar,7,10000,2,
+438,Buch Inc,Oceanography,"CAD, Cloud, Marketing, Design, Kubernetes, Statistics",Raichur,3,5000,73,SC/ST
+439,Chaudhuri-Peri,Meteorology,"Python, Marketing, Excel, Cloud, Kubernetes, Design, CAD, Public Speaking",Sambhal,9,5000,44,Rural Students
+440,Lad and Sons,Media,"Docker, Java, Kubernetes, Design, Excel, Public Speaking, Communication, Finance, Time Management",Sonipat,8,10000,19,Rural Students
+441,"Char, Dar and Modi",Aviation,"Deep Learning, Problem Solving, Python, Kubernetes, CAD",Singrauli,9,50000,1000,Women
+442,Jain-Bhat,Food Tech,"Communication, Kubernetes, Excel, Design, SQL, Python",Begusarai,9,50000,1000,Women
+443,Kunda-Wable,NGO,"Java, Docker, SQL, Communication, Leadership",Alappuzha,7,50000,78,Rural Students
+444,Kalla-Aurora,Tourism,"Statistics, CAD, Cloud, C++, Design, Marketing, Finance, Leadership, Python",Jehanabad,11,100000,0,Disabled
+445,Ratti-Grover,LawTech,"Machine Learning, Java, Leadership, Python, Problem Solving",Parbhani,8,20000,19,
+446,Ramakrishnan and Sons,Space Tech,"Excel, Python, Marketing, Public Speaking, Finance, Kubernetes, CAD, Java",Thrissur,5,100000,95,Rural Students
+447,Karpe Ltd,Defense,"Problem Solving, Marketing, Machine Learning, Leadership, Public Speaking",Secunderabad,5,10000,11,Disabled
+448,Narasimhan Inc,Genomics,"Time Management, Statistics, Docker, Excel, Leadership, Deep Learning, Communication",Dhanbad,10,5000,0,SC/ST
+449,subramaniam plc,Cloud Computing,"Machine Learning, Kubernetes, Python, Communication, Statistics, Cloud",Hyderabad,12,5000,1000,
+450,"Bahl, Vohra and Nigam",Marine,"Java, SQL, Statistics, Leadership, C++",Siwan,10,20000,17,
+451,Pandya-Sem,Aviation,"Cloud, Machine Learning, C++, Docker, Problem Solving, Python",Bhind,6,50000,1000,Rural Students
+452,Pal-Shah,Smart Cities,"Statistics, Time Management, Problem Solving, Kubernetes, Public Speaking, Marketing, Java",Tiruvottiyur,6,100000,6,
+453,Prashad and Sons ,Meteorology,"Deep Learning, Kubernetes, Statistics, Python, Finance, CAD",Mau,4,20000,96,
+454,Bhakta-Bumb ,Climate Change,"Communication, CAD, Cloud, Public Speaking, SQL",Thane,4,100000,0,Rural Students
+455,Upadhyay and Sons,DevOps,"Excel, Problem Solving, Finance, Java, Statistics",Gudivada,4,10000,0,Women
+456,Vohra-Choudhry,Veterinary,"Communication, Machine Learning, C++, Leadership, Time Management, Docker, Deep Learning, Kubernetes, SQL",Pondicherry,6,5000,1000,Rural Students
+457,"Pandya, Lanka and Barad",Electronics,"Deep Learning, Finance, Time Management, Python, Excel, SQL, Cloud, Communication",Bhatpara,8,100000,40,Rural Students
+458,Acharya Group,Consulting,"Problem Solving, Deep Learning, Finance, C++, Java, CAD, Leadership",Tezpur,3,100000,16,Rural Students
+459,"Chandran, Pillai and Kala",Tourism,"Machine Learning, Marketing, Design, SQL, Python, Public Speaking",Dehri,6,5000,1000,Women
+460,Dhar and Sons,Sports,"Java, Public Speaking, Python, Cloud, Finance, Machine Learning",Chinsurah,12,10000,11,
+461,Sathe-Bandi,FinTech,"Marketing, CAD, Public Speaking, Design, Problem Solving, Excel, Finance, Cloud, Deep Learning",Bellary,4,100000,96,SC/ST
+462,"Kale, Koshy and Agate",Film Industry,"Statistics, Leadership, Problem Solving, Communication, Design, Time Management, Cloud, Excel",Alwar,12,5000,8,SC/ST
+463,"Suri, Shankar and Kara",Genomics,"Python, Excel, Public Speaking, Problem Solving, Deep Learning",Haridwar,12,5000,5000,Women
+464,"Sodhi, Dora and Choudhary",Fashion,"Deep Learning, Java, SQL, Machine Learning, Finance, Kubernetes, Leadership, Python, Cloud",Karimnagar,8,50000,80,
+465,yadav ltd,AI & ML,"Docker, Leadership, Design, Java, Excel, Communication, Marketing, Kubernetes, C++, Python",Ongole,5,100000,0,SC/ST
+466,"Chopra, Karan and Kohli",GovTech,"Kubernetes, Marketing, Java, Docker, CAD, Excel, Cloud, SQL, Statistics",Bhalswa Jahangir Pur,9,10000,5000,
+467,"Mani, Korpal and Kar",AI & ML,"Leadership, Excel, Public Speaking, C++, Machine Learning, Cloud, Python, Time Management, Statistics, Kubernetes",Burhanpur,9,20000,89,Disabled
+468,Banerjee PLC,Defense,"Kubernetes, Public Speaking, SQL, Problem Solving, C++, Leadership, Cloud, Design",Hazaribagh,10,50000,0,Women
+469,"Gole, Wali and Peri",Genomics,"Java, Communication, Finance, SQL, Marketing, Deep Learning, Leadership",Pudukkottai,4,50000,81,Rural Students
+470,"Wagle, Bhardwaj and Babu",Quantum Computing,"Leadership, Design, Docker, Statistics, Kubernetes",Amroha,7,10000,1000,Rural Students
+471,"Verma, Savant and Gokhale",Film Industry,"Kubernetes, SQL, Problem Solving, Public Speaking, Finance, Docker, Time Management, Java, Cloud, Machine Learning",Khammam,12,5000,83,Women
+472,,Logistics,"Marketing, Cloud, Finance, Communication, Statistics, SQL, Deep Learning, Python, Public Speaking, Leadership",Vasai-Virar,12,5000,59,
+473,,Child Development,"Design, Machine Learning, Public Speaking, Problem Solving, Time Management, C++, CAD, Excel, Finance",South Dumdum,6,10000,55,SC/ST
+474,"Varghese, Sethi and Menon",Bioinformatics,"Machine Learning, Java, CAD, Design, Finance, Excel, SQL, Deep Learning, Public Speaking",Latur,10,5000,1000,Rural Students
+475,"Rana, Gandhi and Lala",Construction,"Design, Communication, Kubernetes, Machine Learning, SQL, Problem Solving, Marketing, CAD, Public Speaking",Mira-Bhayandar,3,10000,0,
+476,Patel-Ghose,Advertising,"Leadership, CAD, Python, Time Management, Marketing, SQL, Problem Solving, Kubernetes, Excel",Allahabad,3,5000,97,SC/ST
+477,,MedTech,"Communication, Python, Leadership, Statistics, C++, SQL, Docker, Public Speaking, Cloud, Design",Raebareli,12,50000,5000,Rural Students
+478,Nazareth-Ganesan,Forensics,"Marketing, Deep Learning, C++, Machine Learning, Problem Solving, Statistics, Docker, Leadership, Design",Tirupati,5,50000,74,
+479,"Bhatia, Murthy and Kala ",Manufacturing,"Problem Solving, SQL, Public Speaking, Finance, CAD",Kolkata,10,50000,38,Women
+480,,NGO,"Public Speaking, C++, Kubernetes, SQL, Design, CAD, Python, Deep Learning, Machine Learning",Shivpuri,11,100000,19,Disabled
+481,"Bal, Gara and Bal",Journalism,"Cloud, Deep Learning, Design, Finance, Public Speaking, Communication, Statistics, Python, Marketing, CAD",Alappuzha,9,5000,1000,
+482,Pillay-Tara,Forestry,"Java, Public Speaking, Finance, Statistics, Deep Learning, Excel, Design",Ghaziabad,4,0,49,
+483,Sharaf-Pandey,Child Development,"Excel, Problem Solving, Kubernetes, Java, Machine Learning",Motihari,11,20000,1000,Rural Students
+484,"Pandit, Tailor and Bhattacharyya",Neuroscience,"Cloud, Time Management, Finance, SQL, Excel",Vijayawada,5,5000,75,Women
+485,Gola Group,Psychology,"Java, Statistics, Marketing, Machine Learning, Time Management, Python, C++",Bihar Sharif,12,5000,1000,Rural Students
+486,Chanda-Saxena,Music,"Time Management, Leadership, Public Speaking, Deep Learning, Problem Solving",Amravati,6,0,5000,Women
+487,Sankar Inc,Data Science,"Python, SQL, Docker, Public Speaking, Problem Solving, Statistics, Communication, Marketing, C++",Kalyan-Dombivli,11,10000,46,
+488,ramesh-muni,Smart Cities,"Deep Learning, Docker, SQL, Leadership, Communication",Imphal,12,50000,10,Disabled
+489,Goda-Tank,NGO,"Kubernetes, Machine Learning, Cloud, CAD, Java, Statistics, Time Management",Rajkot,11,0,0,Disabled
+490,"Palla, Dhawan and Nori",Software Engineering,"Leadership, Machine Learning, Design, SQL, CAD, Time Management, Kubernetes",Shimoga,7,5000,0,Rural Students
+491,Nagar-Pall,Meteorology,"Marketing, SQL, Deep Learning, Finance, Docker, Python",Vijayanagaram,5,5000,76,
+492,Tak and Sons,Healthcare,"Time Management, Cloud, Design, Communication, Docker, Excel, CAD, SQL, Statistics, Problem Solving",Tirupati,7,5000,1000,Rural Students
+493,Ganesh Inc,DevOps,"C++, Docker, Java, Public Speaking, SQL, CAD, Machine Learning",Karawal Nagar,11,0,5000,Women
+494,Dass-Dutta,Forestry,"Communication, Leadership, Time Management, Problem Solving, CAD, Java",Gurgaon,6,50000,0,Women
+495,"Baria, Tank and Narain",Hospitality,"Problem Solving, Deep Learning, Communication, Finance, Excel, Marketing, Python, CAD, Cloud, Design",Tirupati,9,0,74,Women
+496,narasimhan-goswami,Film Industry,"Deep Learning, Design, Python, CAD, Time Management, Statistics, Marketing, Java, Cloud",Giridih,5,10000,1000,Disabled
+497,Luthra-Mani,HealthTech,"CAD, Python, Design, Leadership, Problem Solving, SQL, Communication, Docker, C++, Excel",Nagercoil,7,10000,0,SC/ST
+498,Banerjee and Sons,DevOps,"Excel, Docker, Finance, Python, Java",Ulhasnagar,6,10000,18,Rural Students
+499,Rana Group,Architecture,"Public Speaking, Problem Solving, CAD, C++, Finance, Leadership, Marketing, Design, SQL, Python",Salem,6,0,64,
+500,Date-Chahal,Neuroscience,"Deep Learning, Communication, C++, Statistics, Finance, Java, CAD, Machine Learning, Leadership, Python",Saharsa,3,0,81,Disabled
+501,Chaudry-Tak,Cyber Law,"Statistics, Finance, Problem Solving, Kubernetes, Cloud, Public Speaking",Ahmednagar,5,20000,5000,Women
+502,Yogi-Mittal,Quantum Computing,"SQL, Java, Leadership, CAD, Cloud, Deep Learning, Excel, Communication",Rourkela,6,20000,5000,Rural Students
+503,salvi llc,Forestry,"Marketing, Excel, SQL, Kubernetes, Docker",Vadodara,6,100000,5000,
+504,Roy and Sons,Manufacturing,"Python, Deep Learning, Statistics, Cloud, Java, Problem Solving, Finance, Time Management, Kubernetes",Amravati,11,100000,1000,SC/ST
+505,"Ghose, Dua and Kala",Testing,"Kubernetes, Cloud, Deep Learning, Java, Public Speaking, Problem Solving, Finance",Gulbarga,10,10000,0,SC/ST
+506,Handa and Sons,Space Research,"CAD, Python, Excel, Kubernetes, Cloud, Statistics, Design, Communication, C++",Anantapur,12,10000,51,SC/ST
+507,Ahuja LLC,Gaming,"Statistics, SQL, Leadership, Deep Learning, Design, Docker, Java, Finance, Communication",Barasat,7,0,1,Disabled
+508,"Hayer, Sachdev and Shenoy ",Fashion,"Time Management, SQL, Docker, Communication, Problem Solving, Cloud",Haridwar,6,50000,0,SC/ST
+509,Gupta-De,Marine,"Kubernetes, Python, Finance, CAD, Time Management, Cloud",Sri Ganganagar,5,5000,29,
+510,Chauhan Group,Construction,"Machine Learning, Problem Solving, Public Speaking, Python, Design, Time Management, Finance, Cloud, Statistics",Ujjain,6,0,0,Rural Students
+511,Chadha-Prakash,NGO,"Finance, Machine Learning, Excel, Deep Learning, C++, Cloud, Python, Design",Kolkata,4,10000,5000,
+512,Konda and Sons,Space Research,"Cloud, Python, Leadership, C++, Excel, Marketing",Tinsukia,7,5000,68,
+513,Shetty-Rai,Agriculture,"Design, Docker, Deep Learning, C++, Excel, Time Management",Bijapur,6,5000,0,Women
+514,"Ahuja, Sachdeva and Gara",Education,"Statistics, Excel, Time Management, Kubernetes, Java, Cloud, CAD, Finance, Machine Learning, Leadership",North Dumdum,6,5000,2,Rural Students
+515,Varghese Ltd,Space Tech,"Kubernetes, Cloud, Deep Learning, Excel, Design, Public Speaking, Machine Learning, Docker, Finance, Communication",Kota,10,0,4,SC/ST
+516,Kala-Parsa,Journalism,"CAD, SQL, Finance, Public Speaking, Marketing, Cloud, Python",Orai,8,100000,15,Disabled
+517,Biswas Group ,Marketing,"C++, Marketing, Python, Java, Statistics, Problem Solving, Kubernetes, Finance, Machine Learning, Design",Shahjahanpur,12,20000,39,SC/ST
+518,Sule Inc,Cybersecurity,"Time Management, Communication, Machine Learning, Kubernetes, Excel, Marketing",Ludhiana,6,0,5000,
+519,"Mittal, Gokhale and Natarajan",Child Development,"SQL, Machine Learning, Leadership, Deep Learning, Excel, Statistics",Gangtok,6,20000,33,SC/ST
+520,"Lanka, Gara and Merchant",Marine,"Cloud, Communication, Public Speaking, Java, Python, Leadership, Design, C++, Time Management",Karimnagar,7,5000,5000,Rural Students
+521,Deshpande Ltd,Aviation,"Statistics, Communication, Java, Public Speaking, CAD, Finance, C++",Tirunelveli,5,20000,1000,
+522,Varty and Sons,MedTech,"Leadership, Deep Learning, Design, Public Speaking, Java, SQL, C++, Kubernetes, Finance",Katihar,7,100000,1000,SC/ST
+523,Khatri Ltd,Blockchain,"Machine Learning, Finance, Public Speaking, Excel, Java, Deep Learning, Time Management, Marketing, Cloud",Lucknow,8,20000,14,
+524,"Kata, Mammen and Gandhi",Education Policy,"Docker, Problem Solving, Excel, Statistics, Cloud",Sangli-Miraj & Kupwad,4,20000,8,SC/ST
+525,grover-radhakrishnan,Space Tech,"Statistics, Marketing, Communication, Docker, Design, Deep Learning, C++, Public Speaking, Python, Machine Learning",Nagaon,8,5000,5000,Disabled
+526,Parekh-Sule,Software Engineering,"Docker, Excel, C++, Machine Learning, Cloud, Deep Learning, Communication, Java",Guntakal,9,20000,0,Disabled
+527,"Hans, Krishna and Bandi",Meteorology,"Java, Docker, SQL, Public Speaking, Cloud, Communication, CAD, Marketing",Bhatpara,6,10000,0,Women
+528,Mahal-Wali,AgriTech,"Kubernetes, Deep Learning, CAD, Marketing, Machine Learning, Python, Time Management, Communication, C++, Docker",Belgaum,10,20000,14,Disabled
+529,,Automobile,"Marketing, Statistics, Machine Learning, Deep Learning, Design, Excel, Problem Solving, Finance, Kubernetes, SQL",Bardhaman,11,5000,72,Women
+530,"Apte, Patla and Devi",Film Industry,"CAD, Python, Time Management, SQL, Problem Solving, Deep Learning, Finance",Bettiah,10,100000,0,Disabled
+531,mangat and sons,Architecture,"Problem Solving, Communication, Deep Learning, Docker, Machine Learning, Time Management, C++, SQL",Bhilai,4,50000,0,Disabled
+532,Sawhney PLC,Neuroscience,"Java, Cloud, Time Management, Python, Deep Learning, Design, SQL",Vijayanagaram,7,20000,1000,Disabled
+533,"Bawa, Kale and Iyer",Design,"Time Management, CAD, Cloud, Leadership, C++, Kubernetes",Howrah,7,0,0,
+534,sunder plc,Insurance,"Leadership, Kubernetes, Marketing, Deep Learning, Machine Learning, Communication, SQL, Statistics, Problem Solving",Moradabad,5,5000,1000,SC/ST
+535,Gade-Varma,Railways,"Problem Solving, Leadership, Communication, CAD, Marketing, Excel, Time Management, Python, Design, Java",Raipur,11,10000,5000,Rural Students
+536,Borde-Choudhury,Forestry,"Time Management, Machine Learning, Deep Learning, SQL, Docker, Leadership, Kubernetes, Java",Bathinda,10,100000,0,Women
+537,"Maharaj, Ganesan and Halder",Hospitality,"Excel, Python, C++, Machine Learning, Leadership, Problem Solving, Marketing",Moradabad,6,100000,5000,SC/ST
+538,"Subramanian, Bail and Warrior",E-commerce,"Time Management, Python, SQL, Design, Cloud",Darbhanga,9,20000,48,
+539,"Raju, Vala and Karan",HealthTech,"SQL, CAD, Excel, Communication, Finance",Amritsar,7,10000,5000,
+540,,Deep Learning,"Finance, Public Speaking, Excel, Time Management, Python, CAD, SQL, Kubernetes, Communication",Mirzapur,7,20000,5000,Disabled
+541,Dara-Batra,Bioinformatics,"Cloud, CAD, C++, Machine Learning, Excel, Time Management, Deep Learning, Leadership",Buxar,6,5000,59,
+542,Jha LLC,Education Policy,"Cloud, Machine Learning, Problem Solving, Python, Deep Learning, Java, Leadership, Time Management, Finance",Baranagar,6,20000,5000,
+543,"Dutt, Contractor and Reddy",Sports,"Public Speaking, CAD, Docker, Deep Learning, Machine Learning, Java, Statistics, Time Management, Problem Solving, Excel",Giridih,6,20000,20,Women
+544,Radhakrishnan and Sons,Quantum Computing,"Communication, Excel, Kubernetes, Machine Learning, Python, Docker, Deep Learning, Leadership",Raebareli,10,50000,5000,Rural Students
+545,Chawla-Ratti,DevOps,"Time Management, Kubernetes, Finance, Communication, Machine Learning",Kharagpur,7,100000,2,
+546,Tara Group,Software Engineering,"SQL, Machine Learning, Deep Learning, Excel, Statistics, C++, Cloud, Docker",Kollam,5,50000,87,Disabled
+547,"Mital, Shroff and Sarraf",Robotics,"Design, SQL, C++, CAD, Excel, Kubernetes, Marketing, Communication, Statistics, Machine Learning",Pimpri-Chinchwad,11,0,37,Disabled
+548,Chacko-Pathak,Food Tech,"CAD, Cloud, Excel, Public Speaking, C++",Alwar,7,0,0,Disabled
+549,Kala LLC,Education,"Python, Problem Solving, Time Management, Marketing, Cloud, C++, Statistics",Ramagundam,8,5000,1000,SC/ST
+550,Sastry LLC,Journalism,"Docker, Cloud, Machine Learning, Problem Solving, Time Management, Marketing, Communication, Deep Learning, Python",Asansol,12,20000,5000,Rural Students
+551,,Cloud Computing,"Finance, Public Speaking, Marketing, CAD, Java, Cloud, SQL, Machine Learning, Leadership, Design",Durgapur,7,100000,63,Rural Students
+552,shankar inc,Environment,"Communication, Cloud, Finance, SQL, Kubernetes, Python, Problem Solving, Design",Berhampur,9,100000,94,Women
+553,Nazareth and Sons,Aviation,"Statistics, C++, Docker, Problem Solving, Deep Learning",Gandhidham,3,10000,1000,SC/ST
+554,Dutt Ltd,Tourism,"Finance, C++, Communication, CAD, Excel",Nadiad,3,20000,1000,Disabled
+555,Dhingra-Basak,TravelTech,"C++, Time Management, Cloud, CAD, Problem Solving, Excel",Ballia,8,20000,5000,SC/ST
+556,,Advertising,"Public Speaking, Machine Learning, Design, Docker, C++",Sonipat,4,50000,0,Rural Students
+557,Nath LLC,Pharmaceuticals,"Marketing, Machine Learning, Communication, Excel, Python, Leadership",Tadepalligudem,4,50000,33,SC/ST
+558,"Bains, Sura and Date",Retail,"Deep Learning, Communication, SQL, Time Management, Python, C++, Public Speaking",Kozhikode,12,5000,9,Rural Students
+559,"Sahni, Munshi and Om",Space Tech,"Statistics, Leadership, Marketing, CAD, Design, Problem Solving, Cloud, Finance, Public Speaking",Howrah,10,100000,41,SC/ST
+560,Kapoor Inc,Cloud Computing,"C++, Communication, CAD, Kubernetes, SQL, Marketing, Java",Nizamabad,4,100000,1000,Rural Students
+561,Kumar-Ganesh,IT,"Cloud, Java, Kubernetes, Deep Learning, Leadership, Problem Solving, Public Speaking, Finance, Communication, C++",Chinsurah,9,50000,0,
+562,Mittal Ltd,Banking,"Python, Marketing, Docker, Deep Learning, C++, SQL, Leadership, CAD, Finance",Kakinada,12,10000,1000,Women
+563,"Chand, Menon and Chowdhury",Banking,"Docker, Python, Communication, CAD, Deep Learning, SQL, Machine Learning, Design, Java, Leadership",Saharsa,10,20000,5000,Women
+564,Baria-Uppal,Sociology,"Finance, Deep Learning, Problem Solving, Python, Docker, C++, Communication",Begusarai,4,0,35,Disabled
+565,Chhabra Ltd,Music,"Statistics, Finance, Kubernetes, Communication, Problem Solving, Excel, Deep Learning",Jammu,12,100000,62,
+566,Naik-Borah,Marine Biology,"Kubernetes, Marketing, Finance, Docker, Communication, Leadership, Time Management, Machine Learning, Statistics, Public Speaking",Ahmedabad,8,5000,90,SC/ST
+567,"Agate, Manne and Nagy",Pharmaceuticals,"Public Speaking, Statistics, Marketing, Cloud, Finance, CAD, Python, Docker, Deep Learning",Aligarh,4,100000,22,
+568,"Shankar, Mander and Upadhyay",Forestry,"Communication, Public Speaking, Java, Deep Learning, C++, Leadership, Cloud, Excel",Ozhukarai,3,20000,0,SC/ST
+569,Sharaf-Gill,Journalism,"Problem Solving, Java, Statistics, Excel, Leadership",Ongole,9,0,1000,
+570,"krish, mitter and doshi",Deep Learning,"SQL, Deep Learning, C++, Machine Learning, Design, Communication",Bijapur,12,5000,55,SC/ST
+571,gulati ltd,Public Health,"Communication, Python, Statistics, Leadership, Machine Learning, Java, Problem Solving, CAD, Kubernetes",Rohtak,9,100000,62,SC/ST
+572,"Mitra, Mishra and Bhasin",Media,"C++, SQL, Leadership, Cloud, Design, Public Speaking",Khammam,4,5000,58,Disabled
+573,Soni-Borah,AR/VR,"Time Management, Cloud, Design, SQL, Leadership, Excel",Ajmer,3,100000,0,Women
+574,"Wable, Rajan and Sathe",Food Tech,"Marketing, Problem Solving, Excel, Docker, Kubernetes, Finance, Machine Learning, Leadership, Public Speaking",Mumbai,8,0,0,Women
+575,Swamy LLC,Logistics,"Deep Learning, Design, C++, Java, CAD, Machine Learning",Amravati,7,0,100,Rural Students
+576,"Contractor, Toor and Sharma",Environment,"Kubernetes, Docker, Public Speaking, Deep Learning, SQL",Baranagar,11,5000,53,Women
+577,Bala Ltd,Forensics,"SQL, Time Management, Docker, Cloud, Design, Java, Python, Leadership, Kubernetes, Communication",Malegaon,9,5000,0,SC/ST
+578,Mand-Soman,HealthTech,"Problem Solving, Finance, Machine Learning, C++, Design, Docker, Public Speaking, Marketing",Sri Ganganagar,4,50000,12,SC/ST
+579,"Puri, Rattan and Kapadia",Insurance,"Communication, Leadership, SQL, Statistics, Cloud, Public Speaking, CAD",Mehsana,3,0,5000,Women
+580,Garde LLC,Blockchain,"Machine Learning, SQL, Kubernetes, Python, Excel, Design, Finance",Kishanganj,12,0,1000,Disabled
+581,Bora Ltd ,Railways,"SQL, Docker, Machine Learning, Cloud, Design, Statistics, Kubernetes",Ludhiana,6,0,1000,Disabled
+582,Ravel-Wason,Logistics,"Docker, Marketing, Problem Solving, Communication, C++, Python, Leadership, Public Speaking",Pudukkottai,9,0,17,Women
+583,,AgriTech,"Communication, Finance, Python, Excel, Kubernetes, CAD, Marketing, C++, Cloud",Jabalpur,12,100000,70,Women
+584,Chaudhuri-Madan,Urban Planning,"Leadership, Python, Excel, Java, Problem Solving, SQL, Cloud",Amritsar,8,10000,16,Disabled
+585,Din-Sandhu,Forestry,"Leadership, CAD, Time Management, SQL, Marketing",Panvel,10,10000,15,Women
+586,Krishnamurthy and Sons,Fisheries,"Java, Problem Solving, Statistics, Public Speaking, Design, Cloud, Docker, Finance",Bardhaman,6,5000,1000,Women
+587,Ravel-Saraf,Government,"Finance, SQL, Leadership, Design, C++, Docker",Muzaffarpur,7,0,0,Disabled
+588,"Date, Madan and Sane",Mining,"Java, Problem Solving, Design, C++, SQL",Sasaram,9,100000,0,Women
+589,"Gala, Setty and Varkey",Government,"Deep Learning, Docker, Design, Leadership, C++, Excel, CAD, Cloud, Python, Java",Shimoga,3,10000,1000,Women
+590,Om and Sons,Healthcare,"C++, Public Speaking, Problem Solving, SQL, Java, Leadership, Communication, Deep Learning, Cloud, Finance",Tirupati,8,5000,58,Disabled
+591,Badami-Banerjee,Sociology,"Cloud, Marketing, CAD, SQL, Excel, Kubernetes, Design",Thoothukudi,5,100000,1000,Disabled
+592,"Din, Varma and Mann",FinTech,"Leadership, Deep Learning, Finance, Design, Time Management, CAD, Marketing, Excel, Kubernetes",Khammam,7,100000,92,Disabled
+593,"Gaba, Acharya and Peri",Public Policy,"Communication, Java, Marketing, Design, Python, Statistics, Excel, C++",Gopalpur,10,50000,58,
+594,Lad-Lalla,Social Work,"Leadership, SQL, Finance, Cloud, Kubernetes",Agartala,6,50000,73,SC/ST
+595,"Verma, Gandhi and Sibal",Nanotech,"Java, Python, Design, C++, Communication, Finance",Danapur,3,50000,9,Rural Students
+596,Vala PLC,Cyber Law,"Python, SQL, Leadership, Machine Learning, Time Management, Deep Learning, Finance, Communication",Bijapur,6,20000,68,Disabled
+597,"Saha, Datta and Som",Petroleum,"Kubernetes, Statistics, Design, C++, Deep Learning, Finance, Machine Learning",Berhampore,4,5000,47,SC/ST
+598,Parmer LLC ,Retail,"SQL, Statistics, CAD, Leadership, Public Speaking",Vijayanagaram,10,10000,37,Disabled
+599,Sankar PLC ,Retail,"Leadership, Communication, Cloud, Problem Solving, Statistics, Machine Learning, Design, Kubernetes",Thane,10,5000,5000,Women
+600,,EdTech,"Time Management, Kubernetes, C++, SQL, Statistics",Aligarh,5,0,47,Disabled
+601,"Chakrabarti, Sawhney and Bhakta",NGO,"C++, Python, Time Management, Finance, Design, Java, Communication",Bally,9,0,19,SC/ST
+602,"Rana, Baral and Padmanabhan",IoT,"Marketing, Finance, CAD, Python, Deep Learning, Docker, Leadership",Rajahmundry,10,20000,47,Women
+603,Behl Ltd,Legal,"Finance, Time Management, Public Speaking, Kubernetes, Machine Learning, Python",Berhampur,12,5000,0,SC/ST
+604,Toor-Pingle,LawTech,"Communication, Leadership, CAD, SQL, Cloud, Docker, Finance, Marketing",Secunderabad,11,5000,84,Rural Students
+605,Bains Inc,Gaming,"SQL, CAD, Communication, Design, Cloud, Java, Statistics, Public Speaking, Problem Solving",Siwan,4,10000,5000,SC/ST
+606,Subramanian-Jhaveri,Film Industry,"C++, Machine Learning, Marketing, Leadership, Communication, Kubernetes, Public Speaking",Bikaner,12,5000,29,Disabled
+607,"Mitra, Gera and Halder ",Meteorology,"Problem Solving, Public Speaking, Docker, Design, CAD",Hindupur,4,100000,5000,Rural Students
+608,Dalal-Bansal,Biotech,"Leadership, Cloud, Finance, Docker, Deep Learning, CAD, Machine Learning, Python, Design",Panvel,12,50000,0,SC/ST
+609,Dasgupta-Dua,Testing,"CAD, Finance, Deep Learning, Excel, Cloud, SQL, Java, Public Speaking, Kubernetes",Dehradun,12,0,0,Rural Students
+610,"Pall, Kapadia and Jhaveri",Aviation,"Kubernetes, Public Speaking, Excel, Problem Solving, SQL, Time Management, Leadership, C++, Cloud, CAD",Malegaon,9,10000,1000,Disabled
+611,Banik Ltd,Meteorology,"Java, C++, Leadership, Finance, Statistics, Kubernetes, Design",Jodhpur,3,20000,92,Rural Students
+612,"Sinha, Behl and Karnik ",Architecture,"Communication, Public Speaking, CAD, Deep Learning, Marketing",Shivpuri,7,5000,45,SC/ST
+613,Chokshi-Randhawa,HR,"Docker, C++, Statistics, CAD, Public Speaking",Bettiah,11,20000,20,SC/ST
+614,"Badami, Aurora and Krishnamurthy",Urban Planning,"Leadership, Java, Marketing, SQL, Excel, C++, Python, Problem Solving, Cloud",Madanapalle,11,20000,8,Women
+615,"Iyer, Vala and Chaudhuri",Social Work,"Public Speaking, Problem Solving, CAD, Excel, Marketing, Docker, Machine Learning, Cloud, Leadership",Ujjain,7,0,1000,Disabled
+616,"Sangha, Deshpande and Palan",Media,"Time Management, Cloud, Marketing, Machine Learning, CAD, SQL, Leadership, Java",Kanpur,3,5000,1000,Disabled
+617,Rai Group,Architecture,"Problem Solving, Python, Excel, Java, Cloud, Finance, Communication, SQL, Design, Public Speaking",Ahmedabad,9,10000,2,SC/ST
+618,"Murthy, Gandhi and Nigam",Climate Change,"C++, Time Management, Design, Finance, Marketing, CAD, Java, Kubernetes, Python",Agra,4,20000,36,Disabled
+619,Salvi-Peri,Petroleum,"Python, Cloud, Deep Learning, Public Speaking, Java, Design, Machine Learning, Time Management, Statistics, Marketing",Pondicherry,3,0,0,Rural Students
+620,"Kuruvilla, Sule and Dyal",FinTech,"Machine Learning, Time Management, SQL, Java, Design, Finance, Excel",Mahbubnagar,7,5000,7,
+621,dugar and sons,Media,"Deep Learning, SQL, Docker, Finance, Time Management, C++, Design, Kubernetes, Communication",Faridabad,12,20000,4,Disabled
+622,"Venkatesh, Mohan and Kapadia",Robotics,"Cloud, Public Speaking, CAD, Time Management, Communication, Design, Problem Solving",Solapur,7,50000,57,SC/ST
+623,"Misra, Jain and Mahal",Robotics,"Design, Excel, Deep Learning, Leadership, Public Speaking, Java, CAD, Kubernetes",Parbhani,3,50000,5000,SC/ST
+624,Verma-Padmanabhan,Civil Services,"Kubernetes, Python, SQL, CAD, Deep Learning, Excel",Morena,3,0,95,
+625,Dewan-Jayaraman,TravelTech,"Leadership, Java, Kubernetes, Finance, Deep Learning",Asansol,9,10000,0,Rural Students
+626,Krishna-Jhaveri,Manufacturing,"Problem Solving, Time Management, CAD, Finance, Public Speaking, Docker, C++, Marketing, Leadership",Udaipur,11,0,9,
+627,Das-Gulati,Genomics,"Kubernetes, Java, Statistics, Deep Learning, Docker, SQL, Communication",Thoothukudi,4,0,37,
+628,Raval Inc,Forensics,"Leadership, Machine Learning, C++, Problem Solving, CAD, Communication, Kubernetes",Durg,4,100000,5000,Rural Students
+629,Sant-Prasad,Data Science,"Machine Learning, Leadership, Design, SQL, Python, C++, Communication, Public Speaking",Parbhani,5,100000,0,SC/ST
+630,"Madan, Ramesh and Mammen",Cybersecurity,"Time Management, Docker, SQL, Machine Learning, Kubernetes, C++, Statistics, Design",Pimpri-Chinchwad,7,5000,5000,Disabled
+631,Bail Group,MedTech,"Time Management, C++, Leadership, Excel, Communication, Marketing, Python",Kozhikode,10,0,5000,Rural Students
+632,Dhaliwal Group,Data Science,"Time Management, Cloud, Kubernetes, SQL, Marketing, Problem Solving, Python, Leadership, Public Speaking",Ichalkaranji,4,50000,17,Rural Students
+633,Dugal Inc,Renewable Energy,"Design, Statistics, Deep Learning, C++, Problem Solving, Kubernetes, SQL",Fatehpur,4,10000,0,Disabled
+634,Biswas-Hayer,Space Research,"Time Management, Marketing, Communication, Deep Learning, Machine Learning, Excel, CAD, Statistics, Docker",Kottayam,5,10000,30,
+635,Balakrishnan-Mukhopadhyay,Nursing,"Kubernetes, Public Speaking, Python, Java, Deep Learning, Marketing, Docker, Problem Solving",Latur,8,5000,0,Women
+636,Bhatti-Ratta,HealthTech,"Problem Solving, Marketing, Deep Learning, Finance, Python, Machine Learning, Leadership, CAD",Amaravati,11,5000,0,Women
+637,Sankar PLC,Data Science,"Marketing, C++, Time Management, Docker, Finance, Excel",Nadiad,11,10000,12,SC/ST
+638,Dara PLC,EdTech,"Problem Solving, Machine Learning, Communication, Marketing, Finance, Excel, C++, Kubernetes, Java, CAD",Jamshedpur,8,20000,0,Rural Students
+639,Koshy-Viswanathan,Architecture,"SQL, C++, Excel, Docker, Public Speaking, Cloud, Machine Learning",Siwan,6,0,5000,Women
+640,,Legal,"Marketing, Excel, Public Speaking, Machine Learning, C++",Dewas,11,10000,1000,Women
+641,"Mammen, Raju and Pillai",Defense,"Finance, C++, Deep Learning, Communication, Cloud, Python",Avadi,10,50000,0,Rural Students
+642,,Data Science,"Java, Design, Python, Marketing, Leadership, Excel",Dharmavaram,5,0,0,Rural Students
+643,Khalsa-Mallick,Banking,"Python, Cloud, CAD, SQL, Time Management, Docker, Java, C++",Sangli-Miraj & Kupwad,4,0,100,Women
+644,Bumb LLC,Pharmaceuticals,"Machine Learning, Kubernetes, Java, Cloud, Leadership, Python, C++",Panihati,5,5000,5000,Disabled
+645,Saini-Panchal,Astrophysics,"C++, Communication, Python, Excel, Machine Learning, CAD, Public Speaking, Finance, Java, Statistics",Uluberia,3,5000,47,SC/ST
+646,"Bal, Ganesh and Mody",Pharmaceuticals,"Finance, Deep Learning, Java, Public Speaking, Problem Solving, Python, Docker, Communication, CAD",Thanjavur,3,0,40,Disabled
+647,Badal-Sundaram,Government,"SQL, Leadership, Excel, Public Speaking, Python, Docker, Problem Solving",Arrah,12,0,57,
+648,"Sathe, Johal and Chhabra",Retail,"Java, Leadership, Cloud, Public Speaking, C++",Purnia,5,100000,1000,Women
+649,Sur-Tailor,Data Science,"Leadership, C++, Communication, Problem Solving, Statistics, Design, Deep Learning, Time Management, Kubernetes",Raebareli,12,20000,1000,Disabled
+650,Talwar PLC,Fisheries,"C++, Time Management, Deep Learning, Design, Docker, Finance, Leadership, Kubernetes, Marketing, Problem Solving",Bangalore,6,20000,99,
+651,Ganesh PLC,Marketing,"Public Speaking, Docker, Python, Deep Learning, Kubernetes, Machine Learning",Ghaziabad,5,50000,99,
+652,Sha-Seshadri,Public Policy,"Leadership, CAD, C++, Excel, Python, Kubernetes, Cloud, Marketing, Design",Sangli-Miraj & Kupwad,5,10000,0,Women
+653,Mall and Sons,Design,"Kubernetes, Python, Java, Design, Leadership, Time Management, CAD, Finance, Public Speaking, Cloud",Malegaon,3,20000,89,Disabled
+654,"Banerjee, Shroff and Sharaf ",TravelTech,"Finance, Communication, CAD, Statistics, Kubernetes, Design, Java, Excel",Bhilwara,12,5000,0,Rural Students
+655,Munshi PLC,Journalism,"Public Speaking, CAD, Finance, Leadership, Docker, SQL, Statistics, Design, Problem Solving, Java",Dindigul,12,100000,88,Rural Students
+656,"Bhatti, Patla and Bava",Environment,"Finance, Python, Leadership, Public Speaking, Machine Learning, Problem Solving, C++, Deep Learning",Kishanganj,5,0,0,Women
+657,"Kalita, Loke and Sehgal",Cybersecurity,"SQL, Cloud, Statistics, Java, Machine Learning",Cuttack,5,0,1000,Women
+658,Dar-Kapadia,GovTech,"Kubernetes, Java, Finance, CAD, Communication, C++, Machine Learning, Design",Guwahati,3,10000,32,Women
+659,Walla-Dube,Defense,"Statistics, Problem Solving, Time Management, Deep Learning, Marketing, Machine Learning, CAD",Bangalore,10,5000,7,Women
+660,,AgriTech,"Java, Deep Learning, Marketing, Docker, Kubernetes, C++, Public Speaking, Communication, Design",Kakinada,6,0,42,Rural Students
+661,Datta-Sharaf,Civil Services,"Leadership, Docker, Finance, Statistics, Kubernetes, Java, Problem Solving, Public Speaking",Nagpur,3,0,1000,Women
+662,Radhakrishnan and Sons,Film Industry,"Problem Solving, Kubernetes, C++, Marketing, Public Speaking, Time Management, Cloud",Nagaon,8,20000,5000,SC/ST
+663,Nadig-Bajwa,Railways,"Problem Solving, Deep Learning, Python, Excel, Finance, Marketing, Leadership, CAD, Machine Learning",Raipur,9,10000,0,Rural Students
+664,Balan and Sons ,Marine,"Deep Learning, Leadership, Excel, Finance, CAD, Public Speaking",Bidhannagar,11,50000,1000,Disabled
+665,Srinivas and Sons,Healthcare,"Docker, Cloud, Marketing, Java, Kubernetes, C++, Finance, Time Management, Statistics, Problem Solving",Sri Ganganagar,3,20000,1000,Disabled
+666,Naik-Modi,Veterinary,"Public Speaking, Machine Learning, Marketing, Statistics, Design, Excel",Panipat,5,50000,5000,Disabled
+667,Dora Ltd,Aviation,"Kubernetes, C++, Machine Learning, Public Speaking, Problem Solving",Kadapa,5,50000,31,
+668,,Fisheries,"Statistics, Machine Learning, Design, Kubernetes, CAD, Marketing",Guwahati,11,50000,37,Women
+669,Khanna PLC,Textiles,"Deep Learning, SQL, Excel, Docker, Cloud, Finance, Problem Solving, CAD, Communication",Motihari,3,5000,1000,
+670,Madan Group,Renewable Energy,"Design, Java, Machine Learning, Leadership, Finance, Marketing",Amravati,11,20000,1000,
+671,"Kara, Dewan and Malhotra",Legal,"Java, Leadership, Problem Solving, Design, Marketing, Python",Rewa,8,100000,61,SC/ST
+672,Hari-Iyengar ,Cyber Law,"Communication, Cloud, Java, Design, C++",Arrah,5,100000,0,
+673,"Thakur, Memon and Palla",Manufacturing,"Docker, Kubernetes, Communication, Statistics, CAD",Aizawl,3,0,30,Women
+674,Dave PLC,Hospitality,"Design, SQL, Kubernetes, Leadership, CAD, Public Speaking, Java",Mau,6,50000,46,SC/ST
+675,Sawhney-Varghese,NGO,"Excel, Python, Problem Solving, Statistics, Leadership, Machine Learning, Cloud, Java",Pune,8,20000,12,SC/ST
+676,"Nanda, Chandra and Kar",Forestry,"SQL, Excel, Machine Learning, CAD, Problem Solving",Vellore,10,5000,5000,SC/ST
+677,Ghose-Sagar,Food Tech,"Leadership, Design, Finance, Problem Solving, C++, Marketing, SQL, Java, Python",Surat,11,10000,1000,
+678,Bhatti-Lata,Sports,"Time Management, Problem Solving, C++, Design, Public Speaking, Machine Learning, Communication",Jamalpur,11,5000,0,Women
+679,"Subramaniam, Bera and Sandhu",Banking,"Statistics, Python, C++, Problem Solving, Java, Excel",Parbhani,10,10000,1000,SC/ST
+680,Raja-Sawhney,Software Engineering,"Finance, Machine Learning, CAD, Deep Learning, C++, Communication, SQL, Python, Design, Statistics",Gandhinagar,11,20000,1000,Rural Students
+681,"Bala, Banik and Kale",Robotics,"Kubernetes, C++, Time Management, Statistics, Cloud, Deep Learning, Communication, Java, Problem Solving, Leadership",Bidhannagar,10,5000,0,Disabled
+682,Nath-Lata,Sales,"Cloud, Leadership, Public Speaking, Deep Learning, Java, Marketing, C++, Communication, Design, Finance",Vijayanagaram,5,50000,35,
+683,Gill and Sons,Defense,"Excel, Deep Learning, Time Management, CAD, Design, Leadership",Tezpur,11,50000,96,Women
+684,Vasa Ltd,Aviation,"Statistics, Finance, Design, Leadership, Docker, Deep Learning, Public Speaking, Cloud, Marketing",Kadapa,11,100000,50,Disabled
+685,"Trivedi, Vala and Krishna",Deep Learning,"Communication, Python, Excel, Machine Learning, Problem Solving, Marketing",Buxar,9,20000,61,SC/ST
+686,Varkey Ltd,Robotics,"Communication, Kubernetes, Python, Design, CAD, Public Speaking",Begusarai,9,50000,15,Disabled
+687,Dara Inc,Space Tech,"Finance, Statistics, SQL, Java, Docker, Leadership, Time Management, C++",Jaunpur,4,0,79,
+688,Baral Ltd,Film Industry,"Python, Time Management, Finance, Public Speaking, Java",Narasaraopet,11,50000,30,SC/ST
+689,"Behl, Bawa and Sodhi",Genomics,"Java, Problem Solving, Communication, Finance, C++, Leadership, Design, Time Management, Docker, SQL",Vadodara,7,5000,5000,
+690,Dey-Mander,Agriculture,"Marketing, Problem Solving, SQL, Finance, Statistics",Tenali,3,20000,5000,Women
+691,"Bawa, Lal and Golla",Climate Change,"Statistics, Problem Solving, Time Management, C++, Kubernetes, Communication",Malegaon,3,20000,1000,SC/ST
+692,Issac-Grewal,Music,"Marketing, C++, Design, Kubernetes, Time Management, Communication, Cloud, Statistics",Jalna,7,0,35,
+693,Parikh-Rajagopalan,Consulting,"Python, Time Management, Java, Docker, Deep Learning, Marketing, Excel, Statistics, Cloud",Proddatur,11,0,60,Women
+694,Modi-Ahluwalia,DevOps,"Java, Finance, CAD, Cloud, Statistics",Surendranagar Dudhrej,11,100000,83,Rural Students
+695,Zachariah-Srivastava,Marketing,"Problem Solving, Excel, Python, Finance, Leadership, Deep Learning, Docker, Machine Learning",Kolhapur,9,50000,5000,Rural Students
+696,"Dhillon, Bahl and Radhakrishnan",Insurance,"Docker, Time Management, Excel, Cloud, Problem Solving, SQL, Kubernetes, Finance, Leadership, Design",Ambala,12,0,52,Disabled
+697,Sanghvi-Shenoy,Climate Change,"Python, CAD, Excel, Public Speaking, Finance, Deep Learning, SQL, Machine Learning",Mehsana,6,10000,5000,SC/ST
+698,Bal and Sons,Legal,"CAD, Time Management, Excel, Problem Solving, Cloud, Communication, Public Speaking",Alwar,12,50000,5000,Rural Students
+699,"Mane, Som and Sridhar",Architecture,"Public Speaking, Marketing, Docker, Excel, Deep Learning, Python, Problem Solving",Mysore,6,10000,1000,Disabled
+700,"Kakar, Kalla and Krishnan",AR/VR,"Leadership, Design, Cloud, Communication, SQL, Kubernetes, Docker",Bhagalpur,12,10000,3,SC/ST
+701,Konda-Yohannan,Fashion,"Deep Learning, Excel, Java, Marketing, Public Speaking, Statistics, Problem Solving, Time Management",Rajpur Sonarpur,8,100000,5000,Rural Students
+702,"Karnik, Mangat and Bath",Biotech,"Problem Solving, Statistics, Design, Communication, Finance, Time Management, Leadership",Solapur,4,50000,81,Rural Students
+703,"Babu, Krishnan and Kadakia",Renewable Energy,"Machine Learning, Problem Solving, CAD, Python, Time Management, C++, Communication, Deep Learning, Docker, Statistics",Pimpri-Chinchwad,6,100000,5000,Disabled
+704,"Jha, Narasimhan and Ahluwalia",Automobile,"Leadership, Marketing, Problem Solving, Design, Kubernetes, Docker, SQL, Deep Learning, Finance, Communication",Korba,9,50000,45,Disabled
+705,"Borah, Keer and Barad",Film Industry,"Statistics, Time Management, Communication, Excel, Public Speaking, Finance, CAD, Machine Learning, Deep Learning, C++",Howrah,6,20000,71,
+706,"sangha, cherian and contractor",Cybersecurity,"Problem Solving, Machine Learning, Design, Statistics, Deep Learning, Docker, CAD",Mango,11,10000,79,
+707,Anand Inc,Aviation,"Communication, Finance, Docker, Leadership, SQL, Marketing",Machilipatnam,7,10000,5000,Rural Students
+708,Sharaf Ltd,Film Industry,"Finance, Time Management, Problem Solving, CAD, Machine Learning",Dibrugarh,3,0,0,Women
+709,,Blockchain,"Design, Marketing, C++, Kubernetes, Communication, Cloud, Public Speaking, Leadership",Jaipur,9,5000,5000,Rural Students
+710,krishnamurthy-barman,Government,"Public Speaking, Leadership, Docker, Python, Time Management, Design, Machine Learning, Kubernetes",Panvel,10,100000,61,Disabled
+711,Garde-Gala,Oceanography,"Deep Learning, Java, Machine Learning, Kubernetes, SQL, Python, Public Speaking",Vellore,7,50000,7,Women
+712,"Malhotra, Bhavsar and Sarkar",Oceanography,"Public Speaking, Excel, Kubernetes, Leadership, Marketing, CAD, SQL, Problem Solving, Python",Firozabad,6,5000,53,Rural Students
+713,Khatri Ltd,Advertising,"Excel, Finance, Cloud, SQL, Docker",Rampur,11,5000,84,Rural Students
+714,Bhakta PLC,AR/VR,"Design, Time Management, Kubernetes, Docker, CAD, Public Speaking, Leadership",Bongaigaon,12,5000,48,Women
+715,Talwar-Chada,Neuroscience,"Design, Docker, Kubernetes, Problem Solving, Statistics, Public Speaking, Marketing, Leadership",Nashik,4,0,31,Women
+716,Magar-Sachar,Blockchain,"Statistics, Cloud, Python, Problem Solving, Machine Learning, Public Speaking, Kubernetes, Leadership, Finance",Fatehpur,4,100000,34,SC/ST
+717,Keer-Kari,Marketing,"C++, Leadership, SQL, Java, CAD",Sonipat,10,0,5000,Rural Students
+718,Banik Inc,Neuroscience,"Finance, Docker, Statistics, Public Speaking, Time Management, CAD, Deep Learning",Chittoor,7,20000,5000,Rural Students
+719,"Choudhury, Dixit and Subramanian",Food Tech,"Python, Statistics, CAD, Public Speaking, Problem Solving, Marketing, C++, Kubernetes, Excel, Communication",Jehanabad,11,10000,1000,
+720,"Bhasin, Dhar and Rama ",Music,"Public Speaking, Statistics, SQL, Java, Docker, Communication, CAD, Design, Cloud",Jamnagar,6,5000,38,Rural Students
+721,Bhat Inc,MedTech,"Machine Learning, Public Speaking, Kubernetes, Docker, Deep Learning, Design",Dharmavaram,10,10000,56,Disabled
+722,desai inc,Aviation,"Java, Finance, Kubernetes, Machine Learning, C++, Docker",Mira-Bhayandar,10,100000,60,Rural Students
+723,sarkar and sons,GovTech,"Excel, Deep Learning, SQL, Finance, Statistics, Public Speaking, Design",Tiruvottiyur,3,20000,5000,Women
+724,Date-Varty,Sports,"Machine Learning, Time Management, Cloud, Communication, Excel, Problem Solving, Design, Deep Learning, Kubernetes",Mango,6,10000,68,Rural Students
+725,Bansal-Sarna,Electronics,"Kubernetes, Java, Python, Docker, SQL, Time Management, Cloud, Design, Public Speaking",Udaipur,11,20000,84,Women
+726,Wadhwa PLC,FinTech,"Java, Finance, Leadership, Machine Learning, Marketing, CAD",Jabalpur,6,10000,14,Women
+727,"Kurian, Datta and Rao",TravelTech,"Marketing, Java, SQL, Deep Learning, CAD, Docker, Python, Public Speaking, Machine Learning, Finance",Siliguri,6,0,4,Disabled
+728,,AgriTech,"Design, Machine Learning, Public Speaking, Statistics, CAD, Communication, Problem Solving, Python",Meerut,7,10000,94,Rural Students
+729,Pillai LLC ,MedTech,"Finance, Kubernetes, CAD, Public Speaking, Marketing, SQL",Hajipur,11,0,83,Rural Students
+730,"Oommen, Murty and Sachar",Robotics,"Machine Learning, Communication, Finance, Deep Learning, Python",Udupi,4,100000,1000,Rural Students
+731,"Sankar, Munshi and Venkataraman",Software Engineering,"Machine Learning, Java, Docker, C++, Marketing, Communication, Design, Python, Problem Solving, Deep Learning",Raichur,9,0,92,Disabled
+732,Dyal-Ramakrishnan,Education,"Java, SQL, Design, Statistics, Communication, Docker, Python, Marketing, Time Management, Finance",Sirsa,3,20000,21,Disabled
+733,Sharma-Modi,Defense,"CAD, Kubernetes, Time Management, Statistics, Leadership, Python",Amaravati,11,50000,1000,Disabled
+734,"Setty, Shetty and Memon",Sociology,"SQL, Machine Learning, Deep Learning, Excel, CAD, Communication, Cloud",Rohtak,12,10000,74,Disabled
+735,Jha LLC,Deep Learning,"Excel, Problem Solving, Machine Learning, Time Management, Python, C++, Finance, Statistics",Anand,11,20000,5000,SC/ST
+736,Chaudhary-Varty,Nanotech,"Problem Solving, Kubernetes, CAD, Machine Learning, Excel, Public Speaking, Finance",Bhimavaram,9,20000,5000,SC/ST
+737,Karpe LLC,Journalism,"Design, Machine Learning, Statistics, Docker, CAD",Fatehpur,7,0,0,SC/ST
+738,"Nayak, Bhattacharyya and Pandit",Environment,"Excel, C++, Problem Solving, Leadership, Python, Docker, SQL, Java, Finance, CAD",Farrukhabad,6,0,12,Women
+739,Randhawa LLC ,Tourism,"Kubernetes, Communication, Excel, CAD, Statistics, Leadership, Cloud, Docker",Farrukhabad,4,50000,62,Disabled
+740,Talwar Ltd,Space Research,"Java, Finance, Deep Learning, Problem Solving, Kubernetes, Docker, Public Speaking, Communication, Design",Jamalpur,3,100000,1000,Rural Students
+741,"Banerjee, Bassi and Swamy",Defense,"Public Speaking, Marketing, Cloud, Communication, Machine Learning, C++, Statistics, Excel, Problem Solving",Shahjahanpur,4,0,35,SC/ST
+742,uppal ltd,MedTech,"Design, Kubernetes, Time Management, Leadership, CAD",Machilipatnam,8,5000,70,SC/ST
+743,Manne Inc,Retail,"Deep Learning, SQL, Machine Learning, Communication, Python, Time Management, Marketing, CAD",Kolhapur,9,5000,1000,Disabled
+744,Agrawal Ltd,Marine Biology,"Statistics, Python, Machine Learning, Kubernetes, Marketing",Bongaigaon,5,0,0,SC/ST
+745,"Dani, Sarma and Virk",Data Science,"C++, CAD, Leadership, Deep Learning, Statistics, Java, Time Management, Design, Public Speaking",Ulhasnagar,11,20000,1000,Disabled
+746,Ghosh-Mahajan,HealthTech,"Communication, Leadership, Problem Solving, Finance, SQL, Python, Design, C++",Panipat,10,0,0,Women
+747,Mishra and Sons,Automobile,"SQL, C++, Java, Python, Cloud, Statistics, Communication, Problem Solving, CAD, Machine Learning",Noida,3,100000,5000,
+748,Narang Group,Nursing,"Leadership, Excel, Kubernetes, Cloud, Machine Learning, Finance, Public Speaking, Docker, Problem Solving",Madurai,4,5000,0,
+749,Ranganathan-Basak,Energy,"CAD, Design, Finance, Communication, Leadership, Machine Learning, Time Management, Public Speaking",Rajahmundry,10,10000,49,SC/ST
+750,Rege Inc,Marine,"CAD, Deep Learning, Design, Excel, Kubernetes, Python",Machilipatnam,4,50000,0,Disabled
+751,Suresh LLC,HealthTech,"Statistics, Docker, Cloud, Finance, SQL, Communication, Problem Solving",Ambattur,8,10000,25,Rural Students
+752,Agate and Sons,Automobile,"Finance, Statistics, Public Speaking, Cloud, Kubernetes, Deep Learning, Excel, C++",Rewa,10,10000,5000,SC/ST
+753,Rana PLC,Electronics,"Finance, Communication, Excel, Design, Public Speaking, Leadership, Statistics, Java, Deep Learning",Gulbarga,10,0,45,Disabled
+754,"Koshy, Radhakrishnan and Samra",Environment,"Time Management, Excel, Statistics, Docker, Problem Solving, SQL",Barasat,4,5000,5000,
+755,"Kant, Johal and Sant",Space Tech,"Java, Python, Problem Solving, Kubernetes, Design, CAD",Ozhukarai,11,20000,77,Disabled
+756,"Gour, Lata and Chacko",Genomics,"SQL, Python, Problem Solving, Kubernetes, Machine Learning, Communication, Docker, Cloud, Excel",Srinagar,11,10000,1000,Rural Students
+757,Goyal and Sons,Fashion,"Problem Solving, Python, Public Speaking, Time Management, Excel, Marketing, Design, C++",Srinagar,6,10000,5,Rural Students
+758,Kade and Sons,Logistics,"Kubernetes, Communication, C++, Time Management, Statistics, Machine Learning",Jhansi,6,5000,0,
+759,,Public Health,"Excel, C++, Marketing, Deep Learning, Java, Communication, Cloud, Leadership",Chandrapur,12,0,5000,SC/ST
+760,"Chokshi, Bhattacharyya and Sha",DevOps,"Statistics, CAD, SQL, Finance, Java, Excel, Problem Solving, Deep Learning, Kubernetes",Adoni,9,50000,97,Disabled
+761,Desai and Sons,Dentistry,"Docker, Communication, SQL, Problem Solving, Machine Learning, Kubernetes",Serampore,12,0,81,Rural Students
+762,Sarma and Sons,IoT,"Time Management, Docker, Communication, Kubernetes, Deep Learning, Machine Learning, Public Speaking, SQL, Cloud",Ramgarh,3,0,53,Disabled
+763,"Ranganathan, Vyas and Kapoor",Software Engineering,"SQL, CAD, Java, Design, Communication, Leadership, Cloud, Kubernetes",Surendranagar Dudhrej,10,0,0,SC/ST
+764,Mody and Sons,Railways,"SQL, Finance, Marketing, Design, Time Management, Kubernetes, Communication, Cloud, Deep Learning",Ambattur,3,5000,65,Women
+765,,DevOps,"SQL, Java, C++, Communication, Leadership, Marketing",Muzaffarnagar,10,0,1000,Disabled
+766,Prashad LLC,Tourism,"Public Speaking, Communication, Finance, CAD, Kubernetes, Cloud, Design",Miryalaguda,4,100000,1000,Rural Students
+767,Karan Inc,Environment,"CAD, Statistics, Docker, Deep Learning, Python, Public Speaking",Allahabad,9,100000,1000,
+768,Yadav Ltd,Gaming,"SQL, Time Management, C++, Cloud, Excel, Public Speaking, Problem Solving, Leadership, Marketing",Gopalpur,10,10000,89,
+769,Goyal-Sethi,Forestry,"Excel, SQL, Python, Communication, Java",Mysore,10,10000,32,
+770,Hari Ltd,Pharmaceuticals,"SQL, Finance, Deep Learning, Marketing, Docker, Excel, Java, Statistics",Nagaon,5,10000,10,Disabled
+771,Agarwal-Sodhi,Agriculture,"Communication, Excel, Public Speaking, Machine Learning, SQL, Java, Leadership, Time Management, Problem Solving, C++",Bijapur,6,10000,94,Disabled
+772,Wason-Dass,Marketing,"Deep Learning, Java, Python, Design, Communication, CAD",Tinsukia,4,5000,5000,Disabled
+773,"Behl, Trivedi and Kala",IoT,"Communication, Public Speaking, Python, Problem Solving, Docker, Time Management, Statistics",Kadapa,7,10000,1000,SC/ST
+774,"Gour, Sandal and Dey",Sociology,"Machine Learning, Problem Solving, SQL, Statistics, Excel, Python, Kubernetes",Malegaon,10,50000,0,Women
+775,"Wagle, Kala and Anne",NGO,"Time Management, SQL, Communication, Design, Kubernetes, Public Speaking",Tadipatri,6,50000,5000,Women
+776,,Pharmaceuticals,"Marketing, Machine Learning, SQL, C++, Problem Solving, Time Management, Kubernetes",Unnao,7,50000,5000,SC/ST
+777,Halder-Biswas,Logistics,"C++, Time Management, Marketing, CAD, Java, Kubernetes, Problem Solving, Communication",Purnia,7,0,0,Women
+778,Kalita-Bawa,IoT,"Public Speaking, Java, CAD, Communication, Statistics, SQL, Leadership, Finance, Docker",Gwalior,5,20000,35,Women
+779,"Chahal, Misra and Deep",Gaming,"Excel, Kubernetes, Cloud, Leadership, CAD",Dharmavaram,8,20000,5000,Women
+780,Palan and Sons,Oceanography,"Docker, Leadership, Problem Solving, Deep Learning, Kubernetes, C++, Excel, Machine Learning",Dhanbad,9,0,9,Women
+781,Ram PLC,Journalism,"Kubernetes, Public Speaking, Deep Learning, Time Management, Docker, Leadership, Statistics, Problem Solving, CAD",Sangli-Miraj & Kupwad,10,0,58,Disabled
+782,"Batta, Choudhry and Maharaj",Marine Biology,"Python, Design, C++, Public Speaking, Statistics, Marketing, Communication, SQL, Docker",Tenali,4,20000,82,
+783,Wali-Deo,Journalism,"Time Management, Finance, Problem Solving, Kubernetes, CAD, Deep Learning, Public Speaking, Design, Docker, Excel",Miryalaguda,12,5000,5000,SC/ST
+784,"Nagy, Madan and Mukherjee",Neuroscience,"Python, Kubernetes, Communication, Finance, Deep Learning, CAD, SQL",Madanapalle,9,50000,84,Women
+785,Deshpande Group,Sociology,"Marketing, C++, Statistics, SQL, Excel, Docker",Berhampore,12,10000,37,SC/ST
+786,Lanka PLC,Renewable Energy,"Problem Solving, Docker, Machine Learning, Deep Learning, Leadership, Kubernetes, Python, C++, Excel, Java",Jabalpur,3,10000,22,Women
+787,"Chandra, Tata and Sood",E-commerce,"Design, Deep Learning, SQL, Public Speaking, Communication, Statistics",Motihari,10,0,1000,Disabled
+788,,Sports,"Communication, Java, C++, Marketing, SQL",Khammam,5,100000,67,Women
+789,"Dar, Saran and Varghese",Aviation,"Python, Problem Solving, Excel, Deep Learning, Docker, Leadership",Bally,6,20000,0,
+790,Chhabra-Balay,Veterinary,"Finance, Machine Learning, Public Speaking, SQL, Communication",Nagaon,4,50000,29,Disabled
+791,"Subramanian, Pillay and Lad",Agriculture,"Leadership, Docker, SQL, CAD, Kubernetes, Deep Learning, Finance, Python",Bikaner,7,50000,87,SC/ST
+792,Deshmukh Inc,E-commerce,"Communication, SQL, Python, Docker, CAD",Buxar,11,0,75,SC/ST
+793,Prashad Inc,Advertising,"Java, Time Management, Excel, Marketing, Python, SQL, Deep Learning, Statistics, Cloud",Nizamabad,8,5000,56,SC/ST
+794,Loke-Subramaniam,Sales,"Machine Learning, Marketing, Communication, SQL, Time Management, CAD, Java, Deep Learning, Design",Arrah,3,100000,5000,
+795,Uppal-Chokshi,Sales,"SQL, Java, Problem Solving, C++, Communication, Machine Learning, Excel, Design, Python, CAD",Malda,8,10000,5000,SC/ST
+796,Parekh-Tak,Meteorology,"Deep Learning, Finance, Time Management, Public Speaking, Design, Cloud, Kubernetes",Bhopal,9,0,1000,Women
+797,"Pradhan, Sheth and Rastogi",Construction,"Java, Communication, Cloud, Deep Learning, CAD, Problem Solving, Docker",Nellore,4,50000,44,Rural Students
+798,"Baria, Basu and Bhagat",Government,"Deep Learning, SQL, Python, Java, Marketing",Bathinda,10,50000,5000,
+799,Master-Mani,Sociology,"Problem Solving, Public Speaking, Finance, CAD, Machine Learning, Statistics, Python, Cloud, Excel, Deep Learning",Bettiah,5,20000,89,Women
+800,Tripathi-Lala,AI Ethics,"Cloud, Python, SQL, C++, Statistics, Deep Learning, Problem Solving, Java, Design, Machine Learning",Adoni,7,0,5000,Disabled
+801,Brahmbhatt Group,Meteorology,"Marketing, Finance, Excel, Java, Docker, CAD, Design, C++, Time Management, Public Speaking",Ichalkaranji,12,10000,48,
+802,"Narayanan, Bir and Om",Chemical Engineering,"Cloud, Time Management, Public Speaking, Java, Docker, Problem Solving, Marketing, Machine Learning, SQL, Python",Baranagar,5,0,46,
+803,Chakraborty Ltd,Veterinary,"Finance, CAD, Cloud, Deep Learning, Marketing, Machine Learning, Leadership, C++",Mahbubnagar,4,100000,0,Rural Students
+804,Modi-Oommen,Healthcare,"Statistics, Kubernetes, Problem Solving, SQL, Leadership, Deep Learning, Docker, Machine Learning, Cloud, CAD",Mehsana,7,5000,42,
+805,"jaggi, varma and kulkarni",Construction,"Machine Learning, Time Management, Design, Docker, Java, Excel, Problem Solving, Marketing, C++, CAD",Bettiah,12,0,21,Rural Students
+806,Upadhyay-Balay,Cyber Law,"Docker, SQL, Problem Solving, Public Speaking, Finance, Kubernetes, C++, Statistics, CAD",Chapra,4,0,68,Women
+807,"Lall, Kanda and Hegde ",Smart Cities,"Python, Statistics, Deep Learning, Communication, Public Speaking, Finance",Raipur,5,100000,1000,SC/ST
+808,"Patel, Karan and Acharya",Petroleum,"Deep Learning, Communication, Marketing, Time Management, Finance",Purnia,6,5000,7,SC/ST
+809,Pall-Gopal,Gaming,"Kubernetes, Finance, Problem Solving, SQL, Time Management, Leadership, Public Speaking, Communication",Solapur,9,0,0,SC/ST
+810,Natarajan PLC,Cloud Computing,"Leadership, Kubernetes, Communication, Python, Problem Solving, SQL",Raichur,3,0,77,Disabled
+811,Kunda and Sons,Blockchain,"Machine Learning, Deep Learning, Excel, Cloud, SQL, Design, Statistics",Jalandhar,4,50000,40,Disabled
+812,"Mane, Khosla and Dey",Tourism,"Public Speaking, Excel, Communication, Design, SQL",Pali,4,20000,5000,Disabled
+813,Chawla LLC,Software Engineering,"Machine Learning, Communication, Python, Kubernetes, Marketing, SQL, Cloud, Design",Machilipatnam,12,20000,5000,
+814,Murthy Ltd,AR/VR,"Statistics, Java, Public Speaking, Deep Learning, C++, Leadership, Cloud, Problem Solving, Kubernetes, CAD",Indore,4,5000,1000,
+815,Sengupta-Dugar,Gaming,"Leadership, Cloud, Machine Learning, SQL, Public Speaking, Communication, CAD",Bhilwara,3,100000,5000,SC/ST
+816,Natarajan-Shetty,Dentistry,"C++, Kubernetes, Leadership, Deep Learning, Docker",Secunderabad,7,50000,5000,
+817,Sane-Mall,Tourism,"Problem Solving, Leadership, Statistics, Public Speaking, Marketing, SQL, Communication",Akola,12,10000,1000,SC/ST
+818,Sarma-Menon,Pharmaceuticals,"Leadership, Problem Solving, Docker, Public Speaking, Finance, Python, C++, Design, Excel, Java",Bhiwani,8,10000,83,
+819,"Solanki, Mital and Ramaswamy",Journalism,"Statistics, Machine Learning, SQL, Communication, C++, Marketing, Public Speaking",Yamunanagar,11,5000,84,
+820,pant inc,Sports,"Excel, Kubernetes, CAD, SQL, Problem Solving, Design, Docker, Public Speaking, Statistics",Narasaraopet,12,0,76,Disabled
+821,Purohit LLC,Automobile,"Python, Kubernetes, C++, Machine Learning, Excel, Communication, SQL, Java, Finance, Docker",Proddatur,12,100000,5000,SC/ST
+822,"Bhavsar, Shenoy and Bal",Deep Learning,"Python, Machine Learning, SQL, Cloud, Marketing",Nandyal,4,5000,22,Women
+823,Venkatesh-Johal ,Space Tech,"CAD, Cloud, Problem Solving, Marketing, Kubernetes, Public Speaking, Python, Finance",Farrukhabad,5,10000,5000,
+824,"bava, dara and sethi",Bioinformatics,"Deep Learning, Java, Docker, Statistics, Kubernetes, Finance, Design, Python, Excel, CAD",Shivpuri,8,0,1000,Women
+825,"Sridhar, Sood and Golla",Electronics,"Machine Learning, Public Speaking, Finance, SQL, Java, Time Management, Docker",Chapra,5,10000,5000,Women
+826,Sarraf-Pandit,Civil Services,"SQL, Deep Learning, Cloud, Docker, C++, CAD, Marketing, Statistics, Problem Solving, Excel",Malda,4,10000,63,Disabled
+827,Guha-Devan,Forensics,"Public Speaking, SQL, Finance, Problem Solving, Kubernetes, Java, Python",Burhanpur,3,20000,5000,
+828,"Dugar, Bassi and Bajwa",Software Engineering,"Docker, Java, Deep Learning, Machine Learning, Statistics",Ambala,12,5000,81,SC/ST
+829,Agate Ltd,Railways,"Excel, Machine Learning, Java, Leadership, Marketing, CAD, C++",Panipat,9,100000,0,Disabled
+830,Bains-Krishnan,EdTech,"Public Speaking, Leadership, Time Management, Statistics, Excel, SQL, C++",Mirzapur,4,20000,0,
+831,Rama Group,Legal,"Deep Learning, Java, Machine Learning, Problem Solving, Excel, Finance, SQL, Communication, Python",Mango,6,5000,1000,SC/ST
+832,Shukla Group,Public Policy,"Leadership, Python, Communication, Design, Java, Machine Learning",Tiruppur,11,100000,5000,Disabled
+833,"Anand, Borah and Mahajan ",HealthTech,"Docker, Design, Communication, Problem Solving, Deep Learning",Chinsurah,5,50000,74,SC/ST
+834,Palla-Zachariah,Advertising,"Design, Machine Learning, Communication, Kubernetes, Docker, CAD, Public Speaking, Java",Kolkata,4,5000,54,Rural Students
+835,"Vohra, Tata and Thakur",Food Tech,"Java, C++, Public Speaking, Kubernetes, Cloud, Statistics",Raipur,3,20000,0,Women
+836,dua-goda,Urban Planning,"Time Management, C++, Statistics, Problem Solving, Communication, Machine Learning, SQL, Python",Kishanganj,8,10000,75,Disabled
+837,Narang-Chaudhuri,Automobile,"Excel, SQL, Docker, Kubernetes, Communication, Time Management, Design, Public Speaking, CAD, Machine Learning",Buxar,11,10000,71,
+838,"Atwal, Shanker and Mannan",Bioinformatics,"Problem Solving, CAD, Finance, Excel, Machine Learning, Docker",Kakinada,11,0,0,SC/ST
+839,Dani-Dass,Sports,"Docker, Cloud, Public Speaking, Excel, Design, Kubernetes, Deep Learning, Communication, Leadership, Java",Mumbai,6,20000,0,Rural Students
+840,"Dhillon, Mallick and Singh",Nursing,"Finance, Excel, C++, Cloud, Kubernetes, Problem Solving, Java, Statistics",Mangalore,5,0,5000,Disabled
+841,Palla Inc,Architecture,"Python, Excel, CAD, Leadership, Communication, Finance, Kubernetes, Deep Learning, Statistics, Problem Solving",Baranagar,8,50000,97,Women
+842,Dugar-Chauhan ,Sociology,"Finance, Marketing, Java, Problem Solving, Deep Learning, Cloud",Jamshedpur,11,5000,5000,Disabled
+843,Karnik-Bhardwaj,Meteorology,"Cloud, Communication, Statistics, C++, Leadership, Problem Solving, Time Management, Excel",Kirari Suleman Nagar,4,0,5000,Disabled
+844,Ratta-Dhawan,Marine Biology,"Problem Solving, Python, Time Management, Marketing, C++, Leadership, Deep Learning, Cloud, Kubernetes",Dharmavaram,7,0,45,Rural Students
+845,"Mall, Prabhu and Trivedi",Sports,"Machine Learning, Time Management, Marketing, Problem Solving, Java, Python, Statistics, Excel",Ludhiana,10,0,0,
+846,"Bajaj, Rout and Golla",Aviation,"CAD, Docker, Time Management, Communication, Kubernetes, Leadership",Kalyan-Dombivli,10,100000,5000,Women
+847,,Insurance,"Leadership, Public Speaking, C++, Excel, CAD, Problem Solving, Statistics, Time Management",Miryalaguda,11,0,0,SC/ST
+848,"Grover, Srinivas and Butala",Insurance,"Cloud, Excel, Time Management, Statistics, Public Speaking",Moradabad,3,0,59,Rural Students
+849,"Sane, Tank and Tak",Consulting,"C++, Docker, Problem Solving, Excel, Statistics, Cloud",Kochi,4,10000,1000,SC/ST
+850,Kadakia Inc,Defense,"Design, Statistics, C++, Communication, Java, Public Speaking, SQL, Cloud, Deep Learning, Kubernetes",Bokaro,7,5000,19,SC/ST
+851,Saraf Group,Testing,"Communication, CAD, Deep Learning, Marketing, Design, C++, Docker",Thoothukudi,4,5000,56,SC/ST
+852,Dhillon-Bandi,LawTech,"Java, CAD, Deep Learning, C++, Leadership, Design, SQL, Problem Solving, Machine Learning",Indore,12,100000,5000,Rural Students
+853,"Gupta, Badal and Saxena",Quantum Computing,"Statistics, Kubernetes, Python, CAD, Docker, Machine Learning",Alwar,6,0,40,Rural Students
+854,,Bioinformatics,"Finance, Machine Learning, CAD, Communication, Deep Learning, Statistics, Leadership",Yamunanagar,9,5000,93,SC/ST
+855,,Meteorology,"Cloud, Python, Design, Leadership, Finance",Nellore,8,0,11,Rural Students
+856,"Tandon, Taneja and Ahuja",DevOps,"Java, SQL, Time Management, Cloud, Communication, Finance, Problem Solving",Ghaziabad,11,50000,5000,Disabled
+857,,DevOps,"Deep Learning, Machine Learning, Public Speaking, Kubernetes, Marketing",Singrauli,10,10000,2,Rural Students
+858,Goyal-Mahal,AgriTech,"Python, C++, Communication, Cloud, Java",Jamalpur,12,5000,71,
+859,,Film Industry,"Python, Docker, Marketing, Finance, C++, Deep Learning, Machine Learning",Nagaon,8,50000,1000,Rural Students
+860,"Murthy, Kari and Pandya",AI Ethics,"Communication, Docker, Python, C++, Finance, Cloud, Java, Machine Learning, SQL",Saharanpur,3,0,21,Rural Students
+861,Dua-Bawa,Construction,"CAD, Machine Learning, Docker, Deep Learning, Time Management, SQL, Leadership, Statistics, Communication, C++",Jalandhar,3,10000,14,SC/ST
+862,"Chaudry, Nath and Brar ",HR,"Design, Finance, Marketing, Java, Python",Sambhal,11,20000,22,Rural Students
+863,Sami PLC,Retail,"Docker, Problem Solving, Python, C++, Deep Learning, Statistics, SQL, Java",Jamalpur,5,100000,20,Disabled
+864,Andra-Bajaj,GovTech,"Marketing, Cloud, Excel, Statistics, Docker, Public Speaking",Anantapuram,7,100000,5000,Rural Students
+865,"Prabhakar, Gole and Bahl",Bioinformatics,"SQL, CAD, Finance, Kubernetes, Problem Solving, Python, Docker, Design",Panipat,4,50000,1,Women
+866,Devi PLC,Government,"Communication, Deep Learning, Python, Machine Learning, Cloud, Statistics, Problem Solving",Tirupati,5,20000,41,SC/ST
+867,"Chopra, Patel and Dora",HealthTech,"Finance, Public Speaking, Excel, Design, Cloud, Python, Docker, Java, C++",Dehradun,8,20000,1000,Disabled
+868,"Borra, Chopra and Ravi",Marine,"Public Speaking, Communication, Marketing, Statistics, Machine Learning, Problem Solving, Finance",Narasaraopet,3,0,0,
+869,Narain PLC,Veterinary,"Finance, Communication, Statistics, Leadership, Machine Learning, Cloud, Kubernetes, Problem Solving, Marketing",Dibrugarh,6,100000,1000,SC/ST
+870,Dara-Nath,Hospitality,"Communication, Marketing, Excel, Statistics, Cloud, Kubernetes, Python",Visakhapatnam,9,10000,5000,Rural Students
+871,Sangha-Bajwa,Nanotech,"Docker, Excel, Time Management, Python, Design, Problem Solving",Unnao,6,20000,0,Women
+872,,Defense,"Communication, Java, Finance, Leadership, Machine Learning, Public Speaking, Python, Cloud, CAD",Durg,10,50000,0,Rural Students
+873,Dugal LLC,Fisheries,"Docker, Public Speaking, Leadership, Excel, SQL, Marketing, Statistics, Problem Solving, C++",Bhiwandi,11,5000,28,Rural Students
+874,Reddy and Sons,Government,"Communication, SQL, Problem Solving, Machine Learning, Statistics, Excel, Leadership",Gurgaon,9,20000,1000,Disabled
+875,"Boase, Narang and Raval",Nursing,"Machine Learning, Marketing, Design, Cloud, Deep Learning, Problem Solving, Finance",Danapur,4,10000,89,Women
+876,"Manda, Bhattacharyya and Kurian ",Film Industry,"C++, Machine Learning, Time Management, Marketing, Kubernetes, Python, Excel",Siliguri,8,100000,0,SC/ST
+877,Kant and Sons,AI & ML,"Communication, Marketing, Statistics, Problem Solving, Finance, Public Speaking, Cloud, Deep Learning",Kolhapur,8,50000,0,SC/ST
+878,suresh-varty,IoT,"Docker, Cloud, Java, Python, Time Management, Communication, Public Speaking, Deep Learning",Jhansi,11,50000,26,Disabled
+879,"Nadig, Yadav and Naik",Journalism,"Deep Learning, Machine Learning, Excel, Python, Public Speaking, Leadership, Communication",Rohtak,11,5000,5000,Disabled
+880,"Nair, Oommen and Iyer",Neuroscience,"Kubernetes, Docker, CAD, Deep Learning, Marketing, Python, Leadership",Patna,10,100000,0,Women
+881,Walla-Pillay,MedTech,"Time Management, Marketing, Excel, Deep Learning, Kubernetes, Problem Solving, Finance, Public Speaking, CAD",Mahbubnagar,4,0,0,Rural Students
+882,"Sampath, Saraf and Radhakrishnan",Public Policy,"SQL, Communication, Docker, Cloud, C++, Design, Python, CAD",Jodhpur,10,50000,0,Disabled
+883,Wagle LLC,Food Tech,"Marketing, Communication, Kubernetes, Problem Solving, Finance, Leadership, C++, Time Management",Loni,8,5000,87,Women
+884,"Bhatt, Doctor and Aggarwal",Sales,"Public Speaking, Python, Cloud, Problem Solving, Communication, Docker",Firozabad,7,20000,51,Rural Students
+885,,Climate Change,"SQL, CAD, Cloud, Communication, Kubernetes, Python, Machine Learning, Java",Asansol,6,5000,5000,Disabled
+886,Tailor PLC,Defense,"Kubernetes, Finance, Marketing, Leadership, C++, Excel, Time Management, Java",Pallavaram,10,0,1000,SC/ST
+887,"Venkatesh, Dyal and Munshi ",Marketing,"Python, Communication, Time Management, Excel, Java, Public Speaking, Design, Docker",Gwalior,10,100000,0,SC/ST
+888,"sehgal, iyer and swaminathan",Psychology,"Cloud, Statistics, Leadership, Kubernetes, Python, Design",Mira-Bhayandar,8,20000,39,SC/ST
+889,Korpal LLC,Banking,"CAD, SQL, Kubernetes, C++, Communication",Jaipur,10,100000,59,Rural Students
+890,Desai Ltd,Marketing,"Docker, Leadership, Marketing, Statistics, CAD, Communication, Deep Learning, Problem Solving, Java, C++",Amroha,11,10000,5000,Women
+891,,IoT,"Machine Learning, Marketing, Problem Solving, Python, Statistics, Docker, Deep Learning, Design",Panihati,6,50000,38,
+892,Singh-Bose,AI & ML,"Deep Learning, Finance, Time Management, C++, Cloud, Statistics, Machine Learning, Java, SQL",Vadodara,12,5000,70,
+893,Loke-Dada,Meteorology,"Marketing, Kubernetes, Excel, Cloud, Docker, Finance",Durgapur,11,0,21,SC/ST
+894,Mishra Inc,EdTech,"Leadership, Communication, Deep Learning, SQL, Docker, Problem Solving",Pune,3,100000,1000,
+895,"Rege, Ahuja and Deshpande",LawTech,"Public Speaking, Marketing, Java, Deep Learning, C++, Docker, Time Management, Python",Kollam,8,0,64,
+896,Wali-Comar,Marine,"Statistics, Problem Solving, Docker, Public Speaking, Excel, Time Management, SQL, Leadership, Kubernetes",Jammu,4,100000,5000,Disabled
+897,Bhalla Inc,Renewable Energy,"Excel, Leadership, Java, Docker, Marketing, C++, Design, SQL, Deep Learning",Chinsurah,12,5000,38,Women
+898,"Sahni, Kuruvilla and Narula",Railways,"Excel, Statistics, Kubernetes, C++, Time Management, Marketing, Python, Design",Chapra,10,100000,5000,Rural Students
+899,Badal-Zachariah,Textiles,"Machine Learning, Marketing, Excel, Design, Python",Khandwa,3,50000,97,Rural Students
+900,Sachar PLC ,Public Health,"SQL, Statistics, Communication, Cloud, Machine Learning, Excel, Public Speaking, Docker",Gandhidham,7,50000,3,Disabled
+901,"Kari, Kulkarni and Devi",Cybersecurity,"Python, Docker, Kubernetes, Statistics, Java, Public Speaking, Cloud, Leadership",Bangalore,3,20000,18,Disabled
+902,"Natt, Chander and Khanna",Nursing,"CAD, Excel, Java, Cloud, SQL, Marketing, Docker, Problem Solving, Kubernetes",Madanapalle,12,0,83,Disabled
+903,"Tandon, Hora and Sami",Tourism,"Statistics, Design, Finance, C++, SQL, Deep Learning",Ghaziabad,5,50000,89,
+904,,Hospitality,"Kubernetes, Leadership, Docker, C++, Python",Allahabad,6,10000,62,Rural Students
+905,Tak Inc,EdTech,"Design, Python, Public Speaking, Machine Learning, Cloud, Problem Solving, Kubernetes, Java",Arrah,12,5000,71,Disabled
+906,"Barman, Bajwa and Biswas",Marketing,"Finance, Leadership, Python, Time Management, Java",Thane,11,20000,27,SC/ST
+907,"Ahuja, Bansal and Mangal",Child Development,"CAD, Statistics, Leadership, Deep Learning, Cloud, Kubernetes, Python, Machine Learning, Public Speaking",Bidar,11,10000,69,Disabled
+908,Oommen PLC,Data Science,"Leadership, C++, Cloud, Excel, Statistics, CAD, SQL, Python, Public Speaking",Sikar,8,50000,73,
+909,Sane Ltd,Sports,"Leadership, Machine Learning, Kubernetes, Design, Python",Mango,8,100000,5000,
+910,Bhandari-Singh,GovTech,"Leadership, SQL, Excel, Problem Solving, Time Management, Java, Communication",Bharatpur,10,20000,44,
+911,Biswas-Loyal,FinTech,"SQL, Statistics, Machine Learning, Java, Design, Finance, Docker",Vijayawada,4,5000,26,Rural Students
+912,oza plc,Education Policy,"Excel, Deep Learning, Time Management, Cloud, Public Speaking, CAD, Design, Statistics, SQL, Machine Learning",Amroha,5,5000,59,
+913,"Varty, Hans and Rajagopal",Manufacturing,"CAD, Leadership, Public Speaking, Statistics, SQL",Karnal,6,0,95,SC/ST
+914,"Bora, Basak and Mand",Construction,"Python, Cloud, Problem Solving, Finance, Deep Learning, Time Management, C++, CAD, Machine Learning, Java",Bettiah,9,20000,5000,Disabled
+915,"kala, patel and khare",Cloud Computing,"Leadership, Problem Solving, Deep Learning, Communication, Kubernetes, Python, Public Speaking, Machine Learning, Time Management, Excel",Bidar,9,20000,28,SC/ST
+916,"Kurian, Kumar and Jaggi",Dentistry,"Time Management, Finance, Statistics, SQL, Machine Learning, Cloud, Marketing, Problem Solving, C++",Mahbubnagar,9,5000,67,Disabled
+917,Bhattacharyya-Dugar,Astrophysics,"CAD, Communication, Finance, Deep Learning, Excel, Problem Solving, Marketing, Statistics, Kubernetes, Design",Sirsa,7,10000,0,Rural Students
+918,Nagarajan-Vasa,Public Policy,"Cloud, Public Speaking, Communication, Machine Learning, Marketing, Finance",Raurkela Industrial Township,4,20000,1000,
+919,"Ganesh, Nori and Kaur",Insurance,"Statistics, Design, Leadership, Docker, Deep Learning, Excel",Jammu,4,20000,0,Disabled
+920,Choudhary Inc,Sports,"Time Management, Marketing, Communication, Public Speaking, Cloud, Java, CAD",Saharsa,6,5000,4,
+921,goyal plc,Hospitality,"Machine Learning, Problem Solving, Finance, C++, Cloud, Docker, SQL, Excel",Jhansi,6,0,56,SC/ST
+922,Munshi-Sidhu,Dentistry,"Communication, Marketing, CAD, Java, SQL, Cloud",Bhind,11,100000,0,SC/ST
+923,Srinivas-Barman,AR/VR,"Java, Public Speaking, Design, Statistics, Python, Problem Solving",Dewas,6,5000,5000,Rural Students
+924,Sahni Inc,Healthcare,"Java, Deep Learning, Finance, Design, Machine Learning, C++, SQL, Leadership",Kurnool,10,0,0,
+925,Srinivas-Kalla,Software Engineering,"Marketing, C++, Leadership, Deep Learning, Java, Design, Machine Learning, Problem Solving, Kubernetes, Cloud",Tadepalligudem,5,10000,43,Women
+926,"kari, rastogi and chand",Journalism,"CAD, Machine Learning, Leadership, Finance, SQL",Purnia,6,5000,13,Women
+927,"Chadha, Nanda and Sawhney",Cyber Law,"Excel, Problem Solving, Leadership, Docker, Cloud",Farrukhabad,7,50000,5000,
+928,Mannan Group,IT,"Docker, Finance, Machine Learning, Cloud, Statistics",Ballia,7,50000,82,SC/ST
+929,"Sanghvi, Butala and Kala",HealthTech,"Docker, SQL, Cloud, Marketing, Finance, Statistics, Python, Time Management, Java",Buxar,11,50000,35,
+930,Dave-Sharma,Public Policy,"Excel, SQL, Leadership, Python, Marketing, Public Speaking, Docker",Agra,10,100000,0,SC/ST
+931,"Taneja, Pradhan and Gaba",LawTech,"Java, Deep Learning, Kubernetes, Communication, Excel, Python, Time Management, Machine Learning, Leadership",Mehsana,11,50000,33,Disabled
+932,Upadhyay-Kuruvilla ,Consulting,"Design, SQL, Cloud, Java, Leadership",Indore,8,100000,1000,Women
+933,Rajagopalan-Kanda,Marketing,"Problem Solving, Kubernetes, C++, Finance, Python, SQL",Mirzapur,10,100000,89,
+934,Gopal Ltd,TravelTech,"Leadership, CAD, Problem Solving, Public Speaking, Cloud, Design, Machine Learning, Finance",Bharatpur,4,5000,40,
+935,"Edwin, Jaggi and Dhar",Gaming,"Marketing, Problem Solving, Python, Time Management, C++, Deep Learning, Java",Korba,3,100000,1000,Women
+936,Dugar-Suri,Healthcare,"Cloud, Leadership, Public Speaking, Kubernetes, Excel, Java, Time Management, Deep Learning, Python",Khandwa,3,50000,29,Disabled
+937,Balay and Sons,Insurance,"Docker, Machine Learning, Public Speaking, SQL, Leadership, C++",Gandhidham,10,50000,6,Rural Students
+938,Narula-Iyengar,Quantum Computing,"Time Management, C++, Java, Python, SQL",Bhopal,7,100000,99,Rural Students
+939,Nagy PLC,Child Development,"Finance, Time Management, Excel, Design, Public Speaking",Rajpur Sonarpur,5,10000,1000,Rural Students
+940,Pillay-Loyal,Fisheries,"Communication, Excel, Marketing, Design, Kubernetes",Agartala,11,20000,43,Rural Students
+941,"Modi, Natarajan and Purohit",Genomics,"Statistics, Cloud, CAD, Kubernetes, Java",Ludhiana,11,10000,89,SC/ST
+942,"Oza, Merchant and Sura",Electronics,"Marketing, C++, Cloud, Docker, Kubernetes, Excel, CAD",Warangal,6,100000,9,Rural Students
+943,"Prasad, Rai and Dalal",Neuroscience,"C++, Public Speaking, Problem Solving, Java, Design, SQL, Python, Finance, Communication, Marketing",Siliguri,8,10000,14,Disabled
+944,"Gole, Kannan and Mutti",Design,"Communication, C++, Leadership, Design, Time Management, Kubernetes, Statistics",Vellore,7,10000,65,Rural Students
+945,"Reddy, Bawa and Chaudhuri",Psychology,"Public Speaking, Machine Learning, Deep Learning, Leadership, Kubernetes, C++, Problem Solving, CAD, Design, Marketing",Jehanabad,5,0,32,Disabled
+946,Thaman-Das,Genomics,"CAD, Time Management, Kubernetes, SQL, Design, Statistics",Amroha,12,5000,18,Rural Students
+947,Sarin Inc,Space Research,"Excel, Time Management, Design, CAD, Docker, Problem Solving, Python, Kubernetes",Ahmedabad,9,0,5000,Rural Students
+948,"Sarkar, Ben and Sekhon",Design,"Machine Learning, Deep Learning, Finance, Excel, Python, Problem Solving, Marketing",Hindupur,5,10000,0,Rural Students
+949,"Dhar, Konda and Char",Space Tech,"Statistics, Docker, Finance, Python, Cloud, Kubernetes, Excel",Nellore,5,20000,5000,
+950,"Dalal, Sachdev and Naidu",Climate Change,"Python, Deep Learning, Java, Kubernetes, Marketing, Design, Problem Solving, Leadership, CAD",Rohtak,10,5000,53,Women
+951,Handa-Gola,Hospitality,"Finance, Design, SQL, Deep Learning, Excel, Python, Java, Marketing",Barasat,9,100000,1000,Rural Students
+952,"Bajwa, Mitter and Sarkar",Fisheries,"Public Speaking, Design, Leadership, C++, Machine Learning, Finance, Excel, Java, Docker, Statistics",Ahmedabad,5,20000,1000,SC/ST
+953,Buch and Sons,Dentistry,"Deep Learning, Time Management, Leadership, Excel, Design, Problem Solving, Communication, CAD, Kubernetes, Docker",Bathinda,11,5000,1000,Disabled
+954,Srinivas LLC,Anthropology,"Java, C++, Time Management, Excel, Python",Ratlam,5,5000,44,SC/ST
+955,"Hayre, Kannan and Chaudhary",Journalism,"SQL, Docker, Marketing, C++, Statistics, Leadership, Public Speaking",Khandwa,6,10000,0,Women
+956,Loke-Sanghvi,Telecom,"Python, CAD, Communication, Cloud, Public Speaking, SQL, Finance, Problem Solving",Panipat,4,10000,93,
+957,"Dass, Wason and Jain",EdTech,"Excel, Python, Machine Learning, C++, Design, SQL, Deep Learning, Marketing, Statistics, Kubernetes",Vadodara,5,100000,0,Disabled
+958,Kota Group,Sales,"Java, Problem Solving, Machine Learning, SQL, C++, Python, Finance, Public Speaking, Leadership, CAD",Hazaribagh,8,10000,0,SC/ST
+959,Ahuja LLC,Retail,"Deep Learning, Public Speaking, Excel, CAD, Machine Learning, Time Management, SQL, Problem Solving",Mangalore,7,5000,49,
+960,"Agrawal, Krishna and Sur",Marine Biology,"Design, Time Management, Communication, Python, Public Speaking",Mehsana,8,5000,42,SC/ST
+961,badal group,Aviation,"Python, Statistics, Communication, C++, Machine Learning",Arrah,3,50000,5000,SC/ST
+962,sahota-raju,Sales,"Time Management, Public Speaking, Python, SQL, Machine Learning, Leadership, Cloud, Finance, Communication, C++",Sonipat,10,100000,1000,Rural Students
+963,Sule-Mohanty,Marine,"Java, Design, C++, Machine Learning, Excel, Time Management, Marketing, CAD, Cloud",Agartala,8,100000,31,Women
+964,Shan-Nair,E-commerce,"Python, Docker, Time Management, Deep Learning, Java, Leadership, Cloud",Pondicherry,7,10000,27,
+965,Wason Inc,Dentistry,"Docker, Marketing, SQL, Communication, Python, Leadership, Cloud",Berhampur,3,0,1000,Disabled
+966,Kala-Sama,AI Ethics,"Java, CAD, Finance, Communication, Marketing, Time Management, Deep Learning, SQL, Kubernetes, Excel",Fatehpur,12,50000,1000,SC/ST
+967,"Pal, Mahal and Arora",Food Tech,"Docker, Java, CAD, Cloud, Kubernetes, Problem Solving",Amritsar,6,20000,1000,
+968,"Morar, Basu and Oak",HR,"Docker, Leadership, Cloud, Kubernetes, Deep Learning, Marketing, Statistics",Sultan Pur Majra,11,5000,0,
+969,Palla Inc,Veterinary,"Marketing, Time Management, Machine Learning, C++, Leadership, Docker, Finance",Ghaziabad,7,5000,8,Disabled
+970,"Kumer, Ahluwalia and Nigam",Climate Change,"Docker, Time Management, Machine Learning, Problem Solving, Communication, Marketing, CAD, Statistics, Java, SQL",Mysore,5,0,32,Disabled
+971,sabharwal-nagarajan,Sociology,"Marketing, Communication, Public Speaking, Finance, Excel, Deep Learning, Design, Docker",Ramgarh,10,50000,0,Disabled
+972,Boase Inc,Textiles,"C++, Public Speaking, Communication, Statistics, Java, Deep Learning",Bardhaman,5,0,5000,Disabled
+973,Bir LLC,Neuroscience,"Communication, Machine Learning, SQL, Python, Design, Statistics, Deep Learning, Excel, Leadership, Marketing",Kota,12,100000,44,SC/ST
+974,"Narain, Chana and Kala",Cybersecurity,"Leadership, Docker, Kubernetes, Excel, Public Speaking, Design, Marketing, Time Management",Surendranagar Dudhrej,10,100000,36,Disabled
+975,Dewan PLC,Quantum Computing,"Public Speaking, Python, Finance, Design, CAD, Leadership, Java, Excel",Ballia,12,100000,1000,Disabled
+976,Varghese-Doctor,Robotics,"Time Management, Deep Learning, Leadership, Marketing, Kubernetes, Python, Design, Docker, C++",Udupi,4,100000,1000,Disabled
+977,prabhakar-jayaraman,Marine Biology,"Python, Public Speaking, Finance, Java, Time Management, Statistics, CAD, Communication",Medininagar,9,10000,0,Rural Students
+978,Bahri-Ramanathan,Music,"Public Speaking, Machine Learning, C++, Statistics, Time Management, Kubernetes, Marketing, Python, Deep Learning, Java",Katni,7,100000,46,Rural Students
+979,Manda-Kanda,Meteorology,"Communication, Finance, Leadership, Marketing, Docker, C++, Problem Solving",Bhiwandi,9,10000,70,
+980,Hayre-Hayre,Civil Services,"C++, Problem Solving, Machine Learning, Time Management, Statistics",Ozhukarai,11,100000,2,SC/ST
+981,Bawa and Sons,AI & ML,"Java, Communication, Statistics, Public Speaking, Finance, CAD, Design, Problem Solving",Chennai,8,0,72,Disabled
+982,"sule, kuruvilla and biswas",Sales,"Design, Deep Learning, Finance, CAD, C++, Statistics, SQL",Ichalkaranji,4,20000,25,Rural Students
+983,Kara-Dara,Telecom,"Kubernetes, Docker, Python, Excel, Time Management, Deep Learning, Public Speaking",Muzaffarpur,11,10000,1000,Women
+984,Gokhale PLC,Nanotech,"Machine Learning, Docker, Cloud, Java, Communication, Public Speaking, Excel, Statistics, Finance, Python",Amaravati,11,20000,80,Disabled
+985,"Oak, Subramaniam and Bhatnagar",Music,"CAD, Finance, Public Speaking, Docker, Deep Learning, C++, Python",Amravati,7,50000,4,Disabled
+986,Narayan Inc,Blockchain,"Marketing, Statistics, Problem Solving, Docker, Cloud",Sonipat,4,50000,0,
+987,"Reddy, Chokshi and Ratti",Psychology,"Leadership, Python, Java, Public Speaking, SQL",Danapur,8,100000,1000,Disabled
+988,pal llc,Construction,"Cloud, Marketing, Deep Learning, Java, Excel, Machine Learning, Design, C++",South Dumdum,6,10000,66,Rural Students
+989,Bobal PLC,Smart Cities,"Kubernetes, Communication, Time Management, Python, Public Speaking, Machine Learning, Deep Learning, Leadership, Problem Solving",Guna,6,50000,50,SC/ST
+990,"Vala, Wali and Soni",Cloud Computing,"Problem Solving, Statistics, Public Speaking, SQL, Finance, Python, Deep Learning",Bally,12,0,1000,Rural Students
+991,Ben-Bose,TravelTech,"C++, Machine Learning, SQL, CAD, Cloud, Python, Statistics, Marketing, Time Management, Design",Bhilwara,5,5000,0,Women
+992,Bains Ltd ,Space Tech,"Problem Solving, SQL, Statistics, Time Management, Excel, Leadership, Python, Public Speaking, Docker, Deep Learning",Berhampur,12,100000,5000,Women
+993,Badal-Sharaf,Forensics,"Finance, Time Management, Machine Learning, Communication, Cloud, Problem Solving, Statistics, Excel, Kubernetes",Sangli-Miraj & Kupwad,3,0,59,SC/ST
+994,Sur-Chaudhuri,Banking,"Java, Cloud, Problem Solving, Statistics, Machine Learning, Time Management, Kubernetes",Anantapur,5,100000,66,Disabled
+995,Modi Group,Chemical Engineering,"Communication, C++, Problem Solving, Time Management, Deep Learning, Docker, Python, Machine Learning",Jammu,11,10000,85,Rural Students
+996,Sharma Group,Media,"Statistics, C++, Excel, SQL, Time Management, Cloud, Python, Problem Solving",Patiala,5,50000,95,SC/ST
+997,"Bail, Bhalla and Bhakta",Cybersecurity,"Machine Learning, Cloud, SQL, Excel, Design, Problem Solving, Communication, Deep Learning, Kubernetes, Docker",Jalandhar,3,100000,67,Women
+998,Khosla-Wagle,Retail,"Statistics, Kubernetes, Cloud, Design, Python, CAD",Kochi,7,10000,1000,Women
+999,"Mannan, Shan and Goyal",FinTech,"C++, Finance, Public Speaking, Time Management, Docker, CAD, Statistics, Excel, Problem Solving, Machine Learning",Bharatpur,9,50000,5000,
+1000,"Chokshi, Thaman and Hora",AgriTech,"Time Management, Problem Solving, Finance, Marketing, Python, Deep Learning, Docker, Leadership, Design, C++",Bhubaneswar,4,20000,81,Rural Students
+943,"Prasad, Rai and Dalal",Neuroscience,"C++, Public Speaking, Problem Solving, Java, Design, SQL, Python, Finance, Communication, Marketing",Siliguri,8,10000,14,Disabled
+35,Ahuja Inc,Deep Learning,"Public Speaking, CAD, Communication, Docker, Statistics, Design, C++",Ichalkaranji,8,10000,38,
+206,Bansal Inc,Construction,"Kubernetes, CAD, Public Speaking, Time Management, Java, Finance, Communication, Machine Learning, Cloud, SQL",Mau,10,20000,0,Women
+81,Chaudhuri Inc,Anthropology,"SQL, Kubernetes, Statistics, Communication, Cloud",Motihari,6,0,34,
+932,Upadhyay-Kuruvilla ,Consulting,"Design, SQL, Cloud, Java, Leadership",Indore,8,100000,1000,Women
+562,Mittal Ltd,Banking,"Python, Marketing, Docker, Deep Learning, C++, SQL, Leadership, CAD, Finance",Kakinada,12,10000,1000,Women
+872,,Defense,"Communication, Java, Finance, Leadership, Machine Learning, Public Speaking, Python, Cloud, CAD",Durg,10,50000,0,Rural Students
+388,,Urban Planning,"CAD, Deep Learning, Marketing, Finance, Leadership, Statistics, SQL",Bhavnagar,8,5000,0,
+2,"Ahuja, Dara and Nayak",Child Development,"Deep Learning, Communication, Java, Cloud, Finance, Machine Learning, Marketing, Kubernetes, Python, Docker",Bhilai,12,5000,5000,Women
+390,Yogi-Bumb,Cloud Computing,"Finance, Machine Learning, CAD, Leadership, Public Speaking",Ambattur,6,100000,0,Rural Students
+566,Naik-Borah,Marine Biology,"Kubernetes, Marketing, Finance, Docker, Communication, Leadership, Time Management, Machine Learning, Statistics, Public Speaking",Ahmedabad,8,5000,90,SC/ST
+106,"Anne, Karpe and Sathe",Space Tech,"Java, Finance, Excel, SQL, Deep Learning, Kubernetes",Erode,3,5000,35,Women
+772,Wason-Dass,Marketing,"Deep Learning, Java, Python, Design, Communication, CAD",Tinsukia,4,5000,5000,Disabled
+822,"Bhavsar, Shenoy and Bal",Deep Learning,"Python, Machine Learning, SQL, Cloud, Marketing",Nandyal,4,5000,22,Women
+477,,MedTech,"Communication, Python, Leadership, Statistics, C++, SQL, Docker, Public Speaking, Cloud, Design",Raebareli,12,50000,5000,Rural Students
+703,"Babu, Krishnan and Kadakia",Renewable Energy,"Machine Learning, Problem Solving, CAD, Python, Time Management, C++, Communication, Deep Learning, Docker, Statistics",Pimpri-Chinchwad,6,100000,5000,Disabled
+402,Shere Ltd,Anthropology,"Python, Statistics, Cloud, Machine Learning, Communication",Salem,9,5000,6,Rural Students
+730,"Oommen, Murty and Sachar",Robotics,"Machine Learning, Communication, Finance, Deep Learning, Python",Udupi,4,100000,1000,Rural Students
+556,,Advertising,"Public Speaking, Machine Learning, Design, Docker, C++",Sonipat,4,50000,0,Rural Students
+162,jhaveri group,FinTech,"Java, Public Speaking, Leadership, Kubernetes, Design, Problem Solving, Communication, Python",Vijayanagaram,9,0,32,SC/ST
